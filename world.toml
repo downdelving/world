@@ -1,0 +1,10 @@
+# The root of the world tree (RFD 0006, P5). Fields are those the server's
+# format version 1 reads; see crates/content/src/format.rs in downdelving/server.
+format = 1
+
+# A new character begins in the first start place.
+start = ["areas/shortweight/places/door-yard"]
+
+# World seconds per real second. 1 is the placeholder until canon and a rules
+# RFD set it (RFD 0006, P15).
+clock_scale = 1

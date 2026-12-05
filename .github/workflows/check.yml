@@ -1,0 +1,56 @@
+# Runs the server's validator on this tree.
+#
+# RFD 0006, P7: the validator is a command of the server binary (`check`) and
+# a required check on `world`. It reports errors (the tree cannot load) and
+# findings (it loads, and a reviewer should look). This job fails on any
+# error; findings are printed for reviewers, who answer them under RFD 0007,
+# B1. The server is built from the `main` of downdelving/server, so the tree
+# is checked by the same code that will load it.
+#
+# P7 asks for the check on the merged result. On `pull_request` the default
+# checkout is the merge of the branch into its base, which is that result as
+# of the last push to the pull request.
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out world
+        uses: actions/checkout@v5
+        with:
+          path: world
+          persist-credentials: false
+      - name: Check out server
+        uses: actions/checkout@v5
+        with:
+          repository: downdelving/server
+          ref: main
+          path: server
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Cache cargo
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            server/target
+          key: server-${{ runner.os }}-${{ hashFiles('server/Cargo.lock') }}-${{ hashFiles('server/crates/**', 'server/Cargo.toml') }}
+          restore-keys: |
+            server-${{ runner.os }}-${{ hashFiles('server/Cargo.lock') }}-
+      - name: Build the server
+        working-directory: server
+        run: cargo build --release --locked
+      - name: Check the world
+        run: server/target/release/downdelving check world

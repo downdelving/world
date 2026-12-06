@@ -11,11 +11,14 @@
 /rust-toolchain             @ndouglas
 /rust-toolchain.toml        @ndouglas
 
-# Files that configure CI checks, should this repository gain any (RFD 0017 V2).
+# rustfmt and clippy also read these from any crate directory, so they are
+# matched anywhere. Files that configure CI checks, should this repository gain any (RFD 0017 V2).
 /deny.toml                  @ndouglas
 /.deny.toml                 @ndouglas
-/rustfmt.toml               @ndouglas
-/clippy.toml                @ndouglas
+rustfmt.toml                @ndouglas
+clippy.toml                 @ndouglas
+.rustfmt.toml               @ndouglas
+.clippy.toml                @ndouglas
 
 # Deployment files are his too (T6). None exist yet; whoever adds the first
 # adds its path here in the same pull request, which is therefore his to review.

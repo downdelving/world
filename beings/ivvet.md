@@ -12,7 +12,7 @@ words = ["cellar", "face", "dig", "digging", "down", "deep", "cut"]
 line = "\"A cellar. That's what the company says, so that's what I say. Ask me how deep a cellar wants to be, and I'll ask you how deep you've seen one go.\""
 
 [[topics]]
-words = ["bend", "ring", "chalk", "dressed stone", "stone", "round", "around"]
+words = ["bend", "ring", "chalk", "dressed stone", "mountain dwarves"]
 line = "\"We came on that wall and went around it. Nobody wanted to be the one who put a pick through mountain-dwarf work. Somebody chalked a ring on it, and somebody else rubbed it half out. Not me, either time.\""
 
 [[topics]]

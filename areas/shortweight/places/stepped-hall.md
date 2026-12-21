@@ -11,6 +11,11 @@ name = "behind"
 to = "areas/shortweight/places/weigh-room"
 description = "A gap at the counter's far end, where the raised floor runs on into the rock."
 
+[[exits]]
+name = "down"
+to = "areas/shortweight/places/the-face"
+description = "A rough opening in the low side's floor near the door, and the company's crooked steps going down."
+
 [[features]]
 name = "counter"
 text = "One run of stone, cut from the living rock rather than built. Its top is worn into shallow dips a long arm apart, one for each place where something was set down and taken up again, many times. The high side has a groove along its top edge, as if a board or a rail once fitted there. The low side's face, above the lip, is plain."

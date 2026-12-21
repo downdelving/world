@@ -1,0 +1,31 @@
++++
+name = "Ketter"
+place = "areas/shortweight/places/door-yard"
+idle = "Ketter looks at you and then back at the door. \"I'm not of the company, if that's who you want. Ask, if you've something to ask.\""
+
+[[topics]]
+words = ["oil", "pour", "sill", "kept", "dead", "jar"]
+line = "\"A little oil on the sill, each evening. My people keep their dead in stone, deep, and mine were kept in a house like this one. Whether it was this one, I can't swear. I pour here because it's the nearest I can come.\""
+
+[[topics]]
+words = ["notches", "notch", "sevens", "seven", "count", "short weight", "shortweight"]
+line = "\"Sevens. My grandmother counted in sevens, and her mother before her. Whoever cut those notches counted the way we do, and the company reads them as cheating because cheating is what it expected to find. I've not seen them myself. I'm going by what Hodda told me.\""
+
+[[topics]]
+words = ["great door", "door", "wedges", "wedge", "seam"]
+line = "\"Driven from within, and well driven. By my people, if you want my guess, and you'll get no thanks for it on this hill. What they shut in, or shut out, I don't know. Nobody who knew has come out to say.\""
+
+[[topics]]
+words = ["doorway", "low door", "hole", "cut", "hall", "go in"]
+line = "\"You don't go into a house through its wall. They did, and called the hall theirs, and they cut it four summers and called that a debt. I've not been through their hole, and I won't.\""
+
+[[topics]]
+words = ["signs", "hollows", "weigh room", "eye"]
+line = "\"Every hill dwarf on this hill has asked me to read them, as if I'd know. I don't. I haven't seen them, and nobody's drawn them for me right. If they're ours, they're older than any hand I learned from.\""
+
+[[topics]]
+words = ["tally", "post", "column", "debt", "pay", "company", "hodda"]
+line = "\"Hodda brings me water and won't tell me the name she says over her stone. That's fair. I don't tell her mine. As for their post: a notch for every day, and not one of them ever asked whose rock it was.\""
++++
+
+A mountain dwarf, narrower than the hill dwarves and grayer, sits on a folded blanket at the foot of the great door with a pack beside him and a small stoppered jar in his lap. He came up the mended road this spring and is not on the company's tally. He has not gone in by their low doorway, and each evening he pours a little oil on the sill.

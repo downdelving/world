@@ -17,7 +17,7 @@ text = "One run of stone, cut from the living rock rather than built. Its top is
 
 [[features]]
 name = "notches"
-text = "Rows of small cuts under the counter's lip, each the width of a thumbnail, where a hand on the low side finds them and an eye across the counter would not. They are cut in groups of seven, not the fives the company cuts on its own tally post. They are thickest at the stations nearest the door. The newest are sharp; the oldest are worn almost smooth by hands. The company counted them twice and got two numbers, forty apart, and each count has its partisans."
+text = "Each cut is the width of a thumbnail, and they run in rows along the underside of the lip. They are cut in groups of seven, not the fives the company cuts on its own tally post. They are thickest at the stations nearest the door. The newest are sharp; the oldest are worn almost smooth by hands."
 
 [[features]]
 name = "stair"

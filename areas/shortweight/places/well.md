@@ -8,7 +8,7 @@ description = "The trodden path back along the hillside to the great door."
 
 [[features]]
 name = "kerbstone"
-text = "Like the rest of the ring, it came out of the cut in the first summer, but it is not the hillside's stone. It is darker and finer in the grain, and one face was dressed flat and square before any hill dwarf touched it. The company found it in the cut's first yard of rock and set it here. The morning's water stands in a shallow dish worn in its top, and by noon it has gone."
+text = "The same gray stone as the rest of the ring, but darker, where four summers of poured water have soaked into it. Its top is worn into a shallow dish, smoother than anything else at the well. Most mornings a little water still stands in the dish, and by noon it has gone. Nothing is cut on it."
 
 [[features]]
 name = "tally-post"

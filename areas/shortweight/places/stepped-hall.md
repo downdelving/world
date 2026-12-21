@@ -13,11 +13,11 @@ description = "A gap at the counter's far end, where the raised floor runs on in
 
 [[features]]
 name = "counter"
-text = "One run of stone, cut from the living rock rather than built. Its top is worn into shallow dips a long arm apart, one for each place where something was set down and taken up again, many times. The high side has a groove along its top edge, as if a board or a rail once fitted there. The low side's face is plain."
+text = "One run of stone, cut from the living rock rather than built. Its top is worn into shallow dips a long arm apart, one for each place where something was set down and taken up again, many times. The high side has a groove along its top edge, as if a board or a rail once fitted there. The low side's face, above the lip, is plain."
 
 [[features]]
 name = "notches"
-text = "Rows of small cuts under the counter's lip, each the width of a thumbnail, where a hand on the low side finds them and an eye across the counter would not. They are cut in groups of seven, not the fives the company cuts on its own tally post. They are thickest at the stations nearest the door. The newest are sharp; the oldest are worn almost smooth by hands. The company counted them twice and got two numbers, eleven apart, and each count has its partisans."
+text = "Rows of small cuts under the counter's lip, each the width of a thumbnail, where a hand on the low side finds them and an eye across the counter would not. They are cut in groups of seven, not the fives the company cuts on its own tally post. They are thickest at the stations nearest the door. The newest are sharp; the oldest are worn almost smooth by hands. The company counted them twice and got two numbers, forty apart, and each count has its partisans."
 
 [[features]]
 name = "stair"

@@ -12,7 +12,7 @@ text = "An eye of black iron as thick as a thumb, set into the underside of the 
 
 [[features]]
 name = "hollows"
-text = "Eleven round hollows in the shelf of living rock, each as smooth inside as a bowl, the smallest a fist would fill and the largest a dwarf could sit in. They are dry and clean. The second largest has its rim chipped on the side toward the room, and in the chip are two scratches from a bar used as a lever. They have dulled, but less than the tool marks around them."
+text = "Twelve round hollows in the shelf of living rock, each as smooth inside as a bowl, the smallest a fist would fill and the largest a dwarf could sit in. They are dry and clean. The second largest has its rim chipped on the side toward the room, and in the chip are two scratches from a bar used as a lever. They have dulled, but less than the tool marks around them."
 
 [[features]]
 name = "signs"

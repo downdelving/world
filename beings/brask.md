@@ -5,15 +5,15 @@ idle = "Brask doesn't look up. \"Seven, eight. Speak, if you're speaking. I'll k
 
 [[topics]]
 words = ["notches", "notch", "short weight", "shortweight", "count", "counted"]
-line = "\"Counted them twice. Same number both times, and I won't tell it you, because the company hasn't agreed what it means. Under the low side, where a buyer's hand rests and a buyer's eye doesn't go. You tell me what that's for.\""
+line = "\"Counted them twice, and I won't tell you the number, because the company hasn't agreed what it means. Under the lip on the low side, where a hand finds them and an eye across the counter wouldn't. You tell me what that's for.\""
 
 [[topics]]
-words = ["eye", "beam", "hung", "swung", "iron"]
+words = ["eye", "beam", "swung"]
 line = "\"Something hung there and swung, and wore the stone smooth doing it. A balance beam, I say. Hodda says a lamp. The eye's empty either way, and an empty eye proves nothing to anybody, which is why we're still arguing.\""
 
 [[topics]]
 words = ["chipped", "pried", "second largest", "rim"]
-line = "\"Somebody pried something out of that one, and not gently. The chips were there when we opened the room. That's all I know, and I'd not trust anyone who tells you more.\""
+line = "\"Somebody pried something out of that one, and not gently. Who, and when, I can't tell you, and I'd not trust anyone who says they can.\""
 
 [[topics]]
 words = ["hollows", "hollow", "shelf", "signs", "sign", "weights"]

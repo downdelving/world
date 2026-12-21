@@ -18,6 +18,10 @@ text = "Two slabs of gray stone, fitted so close that a knife blade will not go 
 [[features]]
 name = "wedges"
 text = "Iron, square in section, a thumb's width where the tips show. There are nine along the seam, from a dwarf's knee to higher than a dwarf can reach. Each was driven from within: the tips are flattened and burred where they came through. Rust has run from each in a brown streak down the stone, and all nine streaks are the same length."
+
+[[features]]
+name = "sill"
+text = "The great door's sill, one long block of the same gray stone. At its middle the stone is darker in a patch the size of two hands, and it smells faintly of lamp oil. The company's spoil has been swept back from the sill there, though nowhere else along the door."
 +++
 
 The mended road ends here, at a door that does not open. Two slabs of grey stone, three times a dwarf's height, stand shut in the hillside; the seam between them shows the tips of iron wedges driven from within. A company of hill dwarves, who call the place Shortweight, has cut its own way in beside them: a doorway so low that a tall visitor must stoop. The cut took four summers. Its spoil fills the road's ruts for a mile back, and its cost is notched on a tally post by the company's well, in a column for each digger, all still growing. Each morning the first water drawn is poured on the kerbstone before anyone drinks.

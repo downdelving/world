@@ -21,11 +21,11 @@ text = "Rows of small cuts under the counter's lip, each the width of a thumbnai
 
 [[features]]
 name = "stair"
-text = "Steps cut square, rising from the hall's far end into the rock. At the ninth step there is a wall: dressed stones laid from the far side, so that only their rough backs show here, with mortar squeezed out between them and never smoothed. No draught comes through it. The stones give back a dull sound when struck."
+text = "Steps cut square, rising from the hall's far end into the rock. At the ninth step there is a wall: dressed stones laid from the far side, so that only their rough backs show here, with mortar squeezed out between them and never smoothed. No draft comes through it. The stones give back a dull sound when struck."
 
 [[features]]
 name = "shaft"
-text = "A square shaft in the ceiling, cut as cleanly as the hall. It runs up at a slant, so the sky never shows; only its light comes down. At noon the light falls on the middle of the counter and nowhere else."
+text = "A square shaft in the ceiling, cut as cleanly as the hall. It runs up at a slant, so the sky never shows; only its light comes down. On a clear day the light crosses the middle of the counter."
 +++
 
 A long hall, cut square by mountain dwarves and now claimed by hill dwarves. A stone counter runs its length, under a shaft that lets down daylight. The floor behind the counter is a hand higher than the floor before it, so whoever stood there stood the taller. Under the counter's lip on the low side, where a hand finds them and an eye across the counter would not, are rows of small notches. The company reads them as short weight, kept by its forebears, and has counted them twice. The stair at the far end is walled up from the other side: only the rough backs of the stones show. The company has not agreed whether to cut the step down.

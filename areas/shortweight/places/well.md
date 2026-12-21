@@ -12,7 +12,7 @@ text = "Like the rest of the ring, it came out of the cut in the first summer, b
 
 [[features]]
 name = "tally-post"
-text = "A squared trunk twice a dwarf's height, lichen on its lower half. Each column is headed by a digger's mark, and under the mark runs a cut for each day dug, in groups of five with the fifth across the other four. The oldest cuts, just under each mark, are grey; the newest, at the foot of each column, are pale, and on the longest columns the foot has turned the corner at the ground. Nothing on the post is crossed out, and no column is closed."
+text = "A squared trunk twice a dwarf's height, weathered silver. Each column is headed by a digger's mark, and under the mark runs a cut for each day dug, in groups of five with the fifth across the other four. The oldest cuts, just under each mark, are gray; the newest, at the foot of each column, are pale, and on the longest columns the foot has turned the corner at the ground. Nothing on the post is crossed out, and no column is closed."
 
 [[features]]
 name = "trough"

@@ -13,7 +13,7 @@ description = "A trodden path along the hillside to the company's well and its t
 
 [[features]]
 name = "great-door"
-text = "Two slabs of grey stone, fitted so close that a knife blade will not go into the seam except where the wedges are. Their faces are plain: no handle, no ring, no keyhole, nothing to pull on from this side. Low on the left slab, at a dwarf's knee, the stone is scored with pale scratches where levers have been set against it."
+text = "Two slabs of gray stone, fitted so close that a knife blade will not go into the seam except where the wedges are. Their faces are plain: no handle, no ring, no keyhole, nothing to pull on from this side. Low on the left slab, at a dwarf's knee, the stone is scored with pale scratches where levers have been set against it."
 
 [[features]]
 name = "wedges"

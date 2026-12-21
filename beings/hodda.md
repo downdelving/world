@@ -4,7 +4,7 @@ place = "areas/shortweight/places/well"
 idle = "Hodda looks up from her knife. \"Ask what you came to ask. I'll tell you what's mine to tell.\""
 
 [[topics]]
-words = ["tally", "post", "column", "columns", "line", "debt", "pay"]
+words = ["tally", "post", "column", "columns", "tally line", "debt", "pay"]
 line = "\"One column a digger, one notch a day of the cut. Mine's the third on this face. Nobody has cut a line under any of them, because a line says the debt's settled, and nobody has agreed who owes it. Hill dwarves don't forget a debt. We just don't always know whose it is.\""
 
 [[topics]]
@@ -21,11 +21,11 @@ line = "\"Walled from the other side. The company hasn't agreed what to do about
 
 [[topics]]
 words = ["eye", "beam", "hollows", "weigh room", "brask"]
-line = "\"I've stood in that room once. Something hung from that eye and swung a long while. What it weighed, ask Brask. He's sure enough for both of us.\""
+line = "\"I've stood in that room once. A lamp hung from that eye, I'd say, to see the weighing by. Brask says it was a balance beam and calls me a fool for the lamp. Ask him; he's sure enough for both of us.\""
 
 [[topics]]
 words = ["cut", "doorway", "spoil", "summers", "dig", "well"]
 line = "\"We dug the well the first summer, and the first stones out of the cut went into its ring. You don't start a debt without water. Four summers it took, beside a door we couldn't open, and the spoil went into the road's ruts.\""
 +++
 
-A broad hill dwarf in a leather apron sits on the trough's edge with a tally knife across her knees, working grit from its blade with her thumb. Her mark heads the third column on the post's near face. She drew this morning's first bucket, and the kerbstone is still dark with it.
+A broad hill dwarf in a leather apron sits on the trough's edge with a tally knife across her knees, working grit from its blade with her thumb. Her mark heads the third column on the post's near face. Each morning she draws the first bucket, and the kerbstone at her feet is dark and worn smooth with the pouring.

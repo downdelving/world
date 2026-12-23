@@ -9,7 +9,7 @@ line = "\"Last winter went as every winter goes. The long columns talk first, so
 
 [[topics]]
 words = ["owe", "owes", "owed", "debt", "pay", "house", "stones", "every stone"]
-line = "\"We owe the house. Every stone we took out of that cut lay where somebody meant it to lie, and we carried it off and tipped it in the valley's ruts. Hodda says she's waiting to be paid. I say we're the ones who'll be asked to pay, and I'd sooner know by whom before they come asking.\""
+line = "\"We owe the house. Every stone we took out of that cut lay where somebody meant it to lie. The first went into this well's ring, and the rest we carried off and tipped in the valley's ruts. Hodda says she's waiting to be paid. I say we're the ones who'll be asked to pay, and I'd sooner know by whom before they come asking.\""
 
 [[topics]]
 words = ["owes us", "opening", "opened", "open"]

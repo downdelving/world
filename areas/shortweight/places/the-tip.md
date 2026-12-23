@@ -6,6 +6,11 @@ name = "yard"
 to = "areas/shortweight/places/door-yard"
 description = "Back up along the edge of the fan to the Door Yard and the great door."
 
+[[exits]]
+name = "down"
+to = "areas/valley-road/places/mendings-end"
+description = "Down the mended road on the company's pale rock, a mile to where the mending ends and the valley's ruts begin."
+
 [[features]]
 name = "fan"
 text = "Broken rock, none of it bigger than a basket holds, spread down the slope in a fan wider than the yard. It is layered like a cake where it has been cut by rain: gray at the bottom, where the first summer's spoil went, and paler with each layer up. The newest is white with dust. A path of trodden rock runs down its middle, and at its edge the rock has been raked flat into the road's ruts."

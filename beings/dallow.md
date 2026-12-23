@@ -24,6 +24,10 @@ words = ["ketter", "mountain dwarf", "oil", "jar", "great door"]
 line = "\"Ketter came up on my cart in the spring, with that jar in his lap the whole way. He paid in coin before he got down, which is more than the company has ever done. Now I bring him a flask of lamp oil with every load. He pays as he goes, so he hasn't got a row.\""
 
 [[topics]]
+words = ["bench", "mending", "end of the mending", "pebble", "pebbles", "thirteen"]
+line = "\"I cut that bench the summer their rock reached it. Thirteen miles of ruts, then the ox gets her breath, then one good mile. The pebbles on the stone aren't mine. Valley folk leave a river stone there going up, for the road. The company's pale ones turned up after, and nobody's owned to them.\""
+
+[[topics]]
 words = ["kerbstone", "first water", "kept", "ford"]
 line = "\"We keep ours at the ford. You say the name over the water as the wheels go through, and the water takes it on down. Up here they pour it on a stone and keep it. I wouldn't tell them who I name, either. That's one thing the company and I agree on.\""
 +++

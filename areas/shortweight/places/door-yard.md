@@ -11,6 +11,11 @@ name = "well"
 to = "areas/shortweight/places/well"
 description = "A trodden path along the hillside to the company's well and its tally post."
 
+[[exits]]
+name = "road"
+to = "areas/shortweight/places/the-tip"
+description = "The edge of the yard, where the company tips its spoil and the mended road comes up."
+
 [[features]]
 name = "great-door"
 text = "Two slabs of gray stone, fitted so close that a knife blade will not go into the seam except where the wedges are. Their faces are plain: no handle, no ring, no keyhole, nothing to pull on from this side."

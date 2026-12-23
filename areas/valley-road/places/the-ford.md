@@ -6,6 +6,11 @@ name = "up"
 to = "areas/valley-road/places/mendings-end"
 description = "Back up the valley's ruts, thirteen miles by the stones, to the bench and the end of the company's mending."
 
+[[exits]]
+name = "across"
+to = "areas/valley-road/places/the-far-bank"
+description = "Into the river between the alder posts, axle-deep for a cart, keeping to the hard bottom, to the yellow clay of the far bank."
+
 [[features]]
 name = "water"
 text = "The river runs broad and shallow here over gravel, brown at the edges and clear in the middle, fast enough to lean on a wader's shins. Two lines of alder posts go across, a cart's width apart, to show where the bottom is hard. The posts are black with wet to a hand above the water and gray above that. Where the ruts go in, the gravel is churned pale, and a little way downstream the river turns and is out of sight."

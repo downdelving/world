@@ -13,6 +13,7 @@ text = "The same gray stone as the rest of the ring, but darker, where four summ
 [[features]]
 name = "tally-post"
 text = "A squared trunk twice a dwarf's height, weathered silver. Each column is headed by a digger's mark, and under the mark runs a cut for each day dug, in groups of five with the fifth across the other four. The oldest cuts, just under each mark, are gray; the newest, at the foot of each column, are pale, and on the longest columns the foot has turned the corner at the ground. Nothing on the post is crossed out, and no column is closed."
+mark = "You cut a short stroke low on the post's far face, apart from the columns and under no digger's mark. It is the palest cut on the post."
 
 [[features]]
 name = "trough"

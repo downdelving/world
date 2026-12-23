@@ -6,6 +6,11 @@ name = "up"
 to = "areas/shortweight/places/the-tip"
 description = "Up the mended mile, on the company's pale rock, to the tip and the Door Yard above it."
 
+[[exits]]
+name = "down"
+to = "areas/valley-road/places/the-ford"
+description = "On down the valley's own ruts, past the strip fields, thirteen miles by the stones to the ford and its smoke."
+
 [[features]]
 name = "ruts"
 text = "Two ruts worn by valley wheels, deep enough that a cart rides in them like a boat in a channel, with grass on the crown between. Brown water stands in the bottoms. On the uphill side each rut is filled to the brim with pale spoil, raked and trodden flat; downhill they are empty. A few loose lumps of the pale rock lie in the first empty stride of the near rut, not raked, as if dropped in passing."

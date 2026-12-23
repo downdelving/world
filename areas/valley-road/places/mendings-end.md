@@ -15,6 +15,7 @@ description = "On down the valley's own ruts, past the strip fields, thirteen mi
 name = "ruts"
 text = "Two ruts worn by valley wheels, deep enough that a cart rides in them like a boat in a channel, with grass on the crown between. Brown water stands in the bottoms. On the uphill side each rut is filled to the brim with pale spoil, raked and trodden flat; downhill they are empty. A few loose lumps of the pale rock lie in the first empty stride of the near rut, not raked, as if dropped in passing."
 mark = "You pick a lump of spoil off the end of the mending, drop it into the first empty stride of the near rut and tread it down. The mended road is a little longer than it was. Nobody counts it."
+marked = "The lump you trod into the near rut is still there at the ragged end of the mending, a little paler than the spoil around it, and a wheel has pressed it down since."
 
 [[features]]
 name = "mile-stone"

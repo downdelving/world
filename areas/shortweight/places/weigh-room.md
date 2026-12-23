@@ -17,6 +17,7 @@ text = "Twelve round hollows in the shelf of living rock, each as smooth inside 
 [[features]]
 name = "signs"
 text = "A sign is cut above each hollow, no two alike. Over the smallest is a ring; then a ring with a stroke through it, two rings touching, a square, a square with a ring inside it, and so on up the shelf, each a little more crowded than the last. All are cut to the same depth, with the same fine chisel as the room's corners. Nobody in the company can read them."
+mark = "You hold a scrap of cloth flat over the signs and rub chalk across it until the rings and squares come up pale on the cloth. A little chalk stays behind in the cuts."
 +++
 
 A low room behind the counter's high side, reached where the raised floor runs on into the rock. Whoever cut the hall cut this too: the same square corners, the same fine tool marks. A beam of dark stone spans the ceiling, and an iron eye is set in its middle, empty; the stone around the eye is worn smooth, as if something hung from it and swung for a long time. Along the back wall runs a shelf of living rock with a row of round hollows in it, graded from one a fist would fill to one a dwarf could sit in. A sign is cut above each hollow, no two alike. The hollows are dry and clean, all but the second largest, whose rim is chipped on one side as if something was pried out of it. The company found the room the week the hall was opened. Some of them say it proves the notches; others say a room for weighing proves only that there was weighing.

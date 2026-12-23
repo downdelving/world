@@ -12,6 +12,18 @@ words = ["kerbstone", "first water", "pour", "poured", "bucket", "kept", "well d
 line = "\"First water to the kerbstone, before any of us drinks. The kept go on while someone remembers them, and this one dug wells. Whose name I say over it is the company's, and you're not on the tally. Don't take it ill. It isn't mine to give.\""
 
 [[topics]]
+words = ["whose name", "what name", "which name", "the name", "her name", "his name"]
+line = "\"Not the name. You've asked it straight, so I'll tell you how it goes instead. It's said under the breath, so the stone hears it and the drinkers don't, and only by whoever drew the bucket. The morning you're on the tally and it's your turn at the windlass, somebody will tell you. Not before.\""
+
+[[topics]]
+words = ["line under", "cut a line", "settle", "settled", "close", "closed"]
+line = "\"Agreement, and we've none. Some say the house owes us for opening it. Some say we owe the house, or whoever's behind that door, for every stone we took. Ivvet says nobody owes anybody and she's digging a claim. Each winter we sit at the trough and argue it, and each spring we go back to digging.\""
+
+[[topics]]
+words = ["sevens", "seven", "fives", "five"]
+line = "\"Fives on the post, because a hand has five, and a hill dwarf counts on the hand she cuts with. The sevens under that counter are somebody else's count. Brask says a cheat's, and Ketter says his grandmother's. Could be both. I don't count in sevens, so I don't argue about them.\""
+
+[[topics]]
 words = ["wedges", "wedge", "great door", "seam", "door"]
 line = "\"Iron wedges, driven from within. Who drove them, and why: ask three of us and you'll get four answers. I don't give one.\""
 

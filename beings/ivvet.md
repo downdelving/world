@@ -8,6 +8,10 @@ words = ["tally", "post", "column", "columns", "debt", "pay", "owed"]
 line = "\"Hodda calls it a debt because she's waiting to be paid. I don't. A notch says I dug here, that day, and what's dug is the company's, the hall and all. That's a claim, not a debt. Mine's the shortest column on the far face, and I mean to make it long.\""
 
 [[topics]]
+words = ["earn", "earning", "earned", "worth", "share", "each notch", "a notch"]
+line = "\"A say. When the cellar's done, the company sits down at the trough and counts, and a long column talks first. Brask's has turned the corner, so he talks now. I mean to be talking before I'm as old as he is.\""
+
+[[topics]]
 words = ["cellar", "face", "dig", "digging", "down", "deep", "cut"]
 line = "\"A cellar. That's what the company says, so that's what I say. Ask me how deep a cellar wants to be, and I'll ask you how deep you've seen one go.\""
 

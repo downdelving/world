@@ -10,6 +10,7 @@ description = "Back into the river between the alder posts, keeping to the hard 
 name = "posts"
 text = "The two lines of alder posts come out of the water and end at the foot of the bank. On this half every post's top is cut to a point; on the near half, across the water, the tops are cut flat. The post in the middle of the river, where the halves meet, is cut flat on the near side of its top and pointed on the far, as if two people had trimmed it from either end and stopped when they met. A hand's width above the water it is worn smooth all round."
 mark = "You wade out to the middle post, where the flat tops meet the pointed ones, lay your palm on it as the carters do going over, and wade back to the clay. The wood is cold and smooth where the hands go."
+marked = "The middle post is smooth where your palm went, as it is where every carter's palm goes. You could not say which part of the smoothness is yours."
 
 [[features]]
 name = "weir"

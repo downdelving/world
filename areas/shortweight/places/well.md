@@ -14,6 +14,7 @@ text = "The same gray stone as the rest of the ring, but darker, where four summ
 name = "tally-post"
 text = "A squared trunk twice a dwarf's height, weathered silver. Each column is headed by a digger's mark, and under the mark runs a cut for each day dug, in groups of five with the fifth across the other four. The oldest cuts, just under each mark, are gray; the newest, at the foot of each column, are pale, and on the longest columns the foot has turned the corner at the ground. Nothing on the post is crossed out, and no column is closed."
 mark = "You cut a short stroke low on the post's far face, apart from the columns and under no digger's mark. It is the palest cut on the post."
+marked = "Your stroke is still there, low on the far face, apart from every column and under no digger's mark. Nobody has cut a line under it, and nobody has cut a second beside it."
 
 [[features]]
 name = "trough"
@@ -23,6 +24,7 @@ text = "A long stone trough beside the post, fed by hand from the windlass bucke
 name = "seats"
 text = "Flat stones set along both sides of the trough, a dwarf's stride apart, each with a digger's mark scratched on its edge, copied from the post. Those nearest the windlass are worn hollow; those down the trough are still rough. At the trough's foot one stone stands across the end of the rows, and it has no mark on it."
 mark = "You sit a while on the stone at the trough's foot, the one with no mark, and scratch your own mark small on its underside, where nobody sitting on it would see."
+marked = "Your mark is still on the underside of the foot stone, small, where you scratched it. You can find it with your fingertips without lifting the stone, and nobody at the trough would know it was there."
 +++
 
 A ring of fitted stones a little way along the hillside from the great door, with a windlass over it and a trough beside it. The company dug the well in the first summer, and the first stones out of the cut went into its ring. One is broader than the rest and worn smooth on top, where water has been poured every morning since: the kerbstone. Whoever draws the first bucket of the day pours it there and says a name under their breath. Hill dwarves count well-diggers among their kept; which one this water is for, the company tells no one who is not on the tally. The tally post stands by the trough, a squared trunk twice a dwarf's height, cut on all four faces into columns, one for each digger, with that digger's mark at its head. The oldest columns have reached the ground and turned the corner. No line has been cut under any of them, and nothing on the post says who is to pay for the days above. Flat stones are set along the trough for sitting, and it is here, each winter, that the company sits down to argue it.

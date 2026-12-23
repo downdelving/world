@@ -18,6 +18,7 @@ text = "At the second bend the cut swings wide around a stretch of wall that is 
 name = "baskets"
 text = "Wicker baskets with rope handles, stacked by the face, some full of broken rock and some empty. The full ones go up the steps on a digger's back and out through the low doorway, and their spoil goes into the road's ruts with the rest. The handles are dark with hands."
 mark = "You shoulder a full basket, carry it up the crooked steps and out through the low doorway, and empty it where the company empties its own. Nobody cuts you a day for it."
+marked = "The basket you carried up is back in the stack, empty, its handles no darker for your hands. Its spoil is somewhere on the tip with the company's own, no different from it, and no column on the post counts it."
 
 [[features]]
 name = "lamp"

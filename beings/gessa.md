@@ -1,0 +1,40 @@
++++
+name = "Gessa"
+place = "areas/shortweight/places/longhouse"
+called = ["cook"]
+idle = "Gessa knocks the spoon on the pot's rim and looks round. \"It's not ready. It's never ready till they come up. Sit, if you're stopping.\""
+
+[[topics]]
+words = ["peas", "pea", "crock", "crocks", "full", "count", "counting"]
+line = "\"One pea a night, when they've eaten and the pot's scraped. I don't count them. If anybody wants to know what the company owes its cook, they can tip the crock out on the table and count them themselves. Nobody has.\""
+
+[[topics]]
+words = ["empty", "other crock", "second", "wiped"]
+line = "\"That one's empty. You can see it's empty. Ask me again when there's something in it.\""
+
+[[topics]]
+words = ["tally", "post", "column", "columns", "days", "debt", "owe", "owed", "paid", "pay"]
+line = "\"The second winter, Rusk stood up at the trough and said a day at the pot was as good as a day at the face. Nebb asked who we'd owe it to, and Brask said leave it, and Hodda cut no column. I wasn't asking for one. I'd only have had to sit down the trough and argue.\""
+
+[[topics]]
+words = ["hall", "sleep", "sleeping", "blanket", "blankets"]
+line = "\"Ask round. Brask says it isn't ours to sleep in. Rusk says he'll sleep in it the night somebody pays. Ivvet says she'd sleep anywhere and then sleeps here. Me, I say it's a hall for weighing in, and I wouldn't lie down on a counter.\""
+
+[[topics]]
+words = ["fire", "hearth", "ash", "banked", "smoke"]
+line = "\"Not out since the first autumn. You don't let the first fire in a new house go out, or the house hasn't taken. My mother said so and I've never tried it to see. I bank it at night and blow it up in the morning, before Hodda's down at the well.\""
+
+[[topics]]
+words = ["pot", "stew", "barley", "food", "eat", "supper", "hungry", "bowl", "stir", "spoon"]
+line = "\"Barley, onion and whatever Dallow brought up the hill last. Have a bowl when they come up. A bowl's no debt in this house, whatever they say at the trough. It's the one thing on this hill nobody keeps a count of, but me with my peas, and I don't add them up.\""
+
+[[topics]]
+words = ["bunks", "bunk", "stranger", "stay", "stopping", "first summer"]
+line = "\"The two by the door are for whoever's let stay. Not on the tally, not on the slate. Dallow had one the night the snow caught her on the road. Take the top if you're stopping. The bottom's under the drip. The first diggers sleep by the door because there was no other end when they came, and they'd sooner freeze than say they've earned the warm one.\""
+
+[[topics]]
+words = ["dallow", "slate", "meal", "sack", "sacks", "salt"]
+line = "\"Dallow chalks every sack against the company coming up the hill. I cook every sack going down their throats, and nobody chalks that. Between the two of us the meal's counted once and eaten once, and I know which I'd rather.\""
++++
+
+A hill dwarf with a broad, scalded forearm and her sleeves pinned up past the elbow stands at the hearth end of the longhouse, stirring the company's pot with a spoon as long as she is. Her hair is bound back in a cloth gone brown with smoke. No digger's mark is burned into the post of any bunk near her; she sleeps, she says, wherever the fire is.

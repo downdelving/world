@@ -12,6 +12,11 @@ to = "areas/shortweight/places/well"
 description = "A trodden path along the hillside to the company's well and its tally post."
 
 [[exits]]
+name = "longhouse"
+to = "areas/shortweight/places/longhouse"
+description = "The other way along the hillside from the well, to a long turf roof dug into the slope, with smoke coming up through it."
+
+[[exits]]
 name = "road"
 to = "areas/shortweight/places/the-tip"
 description = "The edge of the yard, where the company tips its spoil and the mended road comes up."

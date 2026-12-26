@@ -29,7 +29,7 @@ marked = "Your mark is still on the underside of the foot stone, small, where yo
 [[features]]
 name = "cups"
 text = "Along the trough's outer lip, one before each seat, a small round cup is ground into the stone, the width of a thumb and as deep as a knuckle. At the winter count, whoever holds with the one speaking lets a drop of water fall into the cup before that speaker's seat, and by the end of the night the lip shows which seats are wet. The cups nearest the windlass are ground deepest. The cup before the foot stone is ground as deep as any of them. Now they are all dry, with grit in their bottoms."
-mark = "You wet a finger in the trough and let a drop fall into one of the dry cups along the lip, before the seat of whoever you hold with. It is not winter, and the seats are empty. Nobody sees whose cup it was."
+mark = "You wet a finger in the trough and let a drop fall into one of the dry cups along the lip, before the seat of whoever you hold with. It is not winter, and nobody at the trough is counting. If anyone saw whose cup it was, they say nothing."
 marked = "The cup you wet is dry again, with grit in its bottom like the rest. The water was gone long before anyone came to look. Whose seat it stood before, only you know."
 +++
 

@@ -25,7 +25,7 @@ line = "\"Loudest, Nebb says? Somebody has to be. Brask talks first and says lea
 
 [[topics]]
 words = ["side", "sides", "take a side", "cup", "cups", "lip", "agree", "foot stone", "stranger"]
-line = "\"You're not on the tally, so you don't speak at the count. Nobody stops a stranger wetting a cup, though. A drop of water in the cup before a seat says you hold with whoever sits there, and it's dry by morning, so nobody holds it against you. Mine's the third cup from the windlass. I'm not asking. I'm telling you where it is.\""
+line = "\"You're not on the tally, so you don't speak at the count. Nobody stops a stranger wetting a cup, though. A drop of water in the cup before a seat says you hold with whoever sits there, and it's dry by morning, so nobody holds it against you. Mine's the one in front of me, nearest the windlass. I'm not asking. I'm telling you where it is.\""
 
 [[topics]]
 words = ["ivvet", "claim"]

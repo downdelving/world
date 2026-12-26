@@ -23,10 +23,14 @@ text = "One run of stone, cut from the living rock rather than built. Its top is
 [[features]]
 name = "notches"
 text = "Each cut is the width of a thumbnail, and they run in rows along the underside of the lip. They are cut in groups of seven, not the fives the company cuts on its own tally post. They are thickest at the stations nearest the door. The newest are sharp; the oldest are worn almost smooth by hands."
+mark = "You crouch at the station nearest the door, put your thumb under the lip and count the row by touch, a group at a time, as whoever cut it must have read it: nine sevens and three over. The three over are sharp. From where you crouch you can feel every notch and see none of them."
+marked = "You find your station again by touch, nearest the door, and count it under your thumb: nine sevens and three over, as you counted it before."
 
 [[features]]
 name = "stair"
 text = "Steps cut square, rising from the hall's far end into the rock. At the ninth step there is a wall: dressed stones laid from the far side, so that only their rough backs show here, with mortar squeezed out between them and never smoothed. No draft comes through it. The stones give back a dull sound when struck."
+mark = "You climb to the ninth step and strike the wall with the heel of your hand, three times, as you would knock at a door. The stones give back their dull sound. Nothing answers, and no dust comes down."
+marked = "The wall at the ninth step is as it was when you knocked: rough backs, squeezed mortar, no draft. If anything on the far side heard you, it has not knocked back."
 
 [[features]]
 name = "shaft"

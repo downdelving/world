@@ -1,0 +1,36 @@
++++
+name = "Pell"
+place = "areas/shortweight/places/stepped-hall"
+called = ["carrier"]
+idle = "Pell shifts the basket's rope off his shoulder and gets his breath. \"Go on, while I'm sat. When I stand up, this goes out to the tip.\""
+
+[[topics]]
+words = ["carry", "carrying", "basket", "baskets", "spoil", "handles", "load", "loads"]
+line = "\"Every basket off that face comes up the steps, and most of them come up on my back. Ivvet swings and I carry. You'll have seen the handles are dark with hands. That's mostly mine. If you want my days, count the dark.\""
+
+[[topics]]
+words = ["tally", "post", "column", "day", "days", "notch", "cut a day", "counts"]
+line = "\"My column stops in the cut's third summer, well up the post, and its last cuts have gone as gray as its first. Hodda cuts a day for a day at the face, and I've not swung a pick since. Rusk wants my carrying cut on the post as well. I've asked him not to. The post counts what was cut out of the hill, and I've cut nothing since.\""
+
+[[topics]]
+words = ["hand", "wrapped", "fingers", "leather", "hurt", "pick"]
+line = "\"Third summer of the cut, beside the great door. A stone came away from the face, and my hand was under it. It holds a rope. It won't hold a pick. I've carried ever since: the cut's spoil out to the ruts, and now the face's up these steps.\""
+
+[[topics]]
+words = ["rusk", "winter", "trough", "argue", "argument", "seat", "cup", "cups"]
+line = "\"Every winter Rusk stands up and says a day carried is a day dug, and looks at me while he says it. I don't wet his cup. He knows why, and he says it anyway. I'd think less of him if he stopped.\""
+
+[[topics]]
+words = ["carried one", "i carried", "carried a basket", "help", "stranger", "nobody cut"]
+line = "\"You carried one up? Then you know how it goes. Nobody cut you a day for it, and nobody will. The rock doesn't mind who lifted it, and it's on the tip all the same.\""
+
+[[topics]]
+words = ["notches", "counter", "lip", "sevens", "seven", "station"]
+line = "\"I set the basket on the lip by the door to get my breath, every trip, and my thumb's under it before I know. Nine sevens and three over, at that station. Whoever kept that count stood where I stand, on the low side by the door, with a load. I'd like to think they were counting loads. Brask says they were counting what was short. Could be the same thing.\""
+
+[[topics]]
+words = ["cellar", "deep", "how deep", "digging toward", "ivvet"]
+line = "\"Ivvet says a cellar, because the company says so. I carry what comes up. What it's coming up out of isn't mine to name, and I don't go down any farther than the baskets.\""
++++
+
+A hill dwarf, broad in the back and short in the neck, sits on the low side's floor between the head of the crooked steps and the low doorway, with a full basket of spoil set on the counter's lip beside him. His right hand is bound in a strip of leather, and its fingers do not close. The basket's rope handles are dark, and the leather pad on his shoulder darker. His mark heads a column on the tally post's far face that stops a long way short of the ground.

@@ -28,6 +28,10 @@ words = ["tally", "column", "pay", "debt"]
 line = "\"My column's turned the corner. Don't ask me what that's worth. Ask who's paying, and watch everybody study the floor.\""
 
 [[topics]]
+words = ["winter", "trough", "argue", "argument", "talk first", "long column", "leave it"]
+line = "\"Long column talks first, so I talk first, every winter, and every winter I say the same two words. They think I'm tired. I'm not tired. I've had my thumb under that counter's lip, and I'd sooner owe a debt I can't name than learn who's been keeping the count of it all this time.\""
+
+[[topics]]
 words = ["stair", "walled", "wall"]
 line = "\"Walled from the other side, and well walled. I'd leave it. Some debts you don't go looking for.\""
 

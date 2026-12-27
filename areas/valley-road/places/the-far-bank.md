@@ -6,6 +6,11 @@ name = "across"
 to = "areas/valley-road/places/the-ford"
 description = "Back into the river between the alder posts, keeping to the hard bottom, to the ford's houses and the reeve's bell."
 
+[[exits]]
+name = "down"
+to = "areas/valley-road/places/the-bend"
+description = "Along the water's edge on the stones, below the weir, to where the river turns hard against the hill."
+
 [[features]]
 name = "posts"
 text = "The two lines of alder posts come out of the water and end at the foot of the bank. On this half every post's top is cut to a point; on the near half, across the water, the tops are cut flat. The post in the middle of the river, where the halves meet, is cut flat on the near side of its top and pointed on the far, as if two people had trimmed it from either end and stopped when they met. A hand's width above the water it is worn smooth all round."

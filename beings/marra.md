@@ -37,6 +37,10 @@ words = ["weir", "eel", "eels", "trap", "wattles", "basket", "catch", "catches"]
 line = "\"Eels, in the autumn, when they run downriver in the dark of the moon. The rest of the year it catches whatever the river has finished with, and I clear it every morning so the water doesn't back up. Some of what it catches I throw back. Some I keep.\""
 
 [[topics]]
+words = ["bend", "spit", "willow", "old trap", "old basket", "crushed", "pool", "cut bank"]
+line = "\"That trap on the spit was there before my weir was. Willow, and wound backwards, by somebody who wasn't taught where I was taught. It came down from above, then, past the ford and over where my wattles stand now, in a flood before I'd built them. Nobody up the valley sets willow. I've never dug it out to see whose it was. Some things the river sets down, you leave where it set them.\""
+
+[[topics]]
 words = ["road", "ruts", "rise", "beyond", "over the rise", "far side", "far bank"]
 line = "\"The road goes on over the rise, and the carters go with it. Where they go is their business. I keep the bank and the weir, not the road.\""
 +++

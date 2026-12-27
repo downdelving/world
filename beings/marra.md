@@ -43,6 +43,10 @@ line = "\"That trap on the spit was there before my weir was. Willow, and wound 
 [[topics]]
 words = ["road", "ruts", "rise", "beyond", "over the rise", "far side", "far bank"]
 line = "\"The road goes on over the rise, and the carters go with it. Where they go is their business. I keep the bank and the weir, not the road.\""
+
+[[topics]]
+words = ["look back", "looking back", "looked back", "crest", "carters", "turn round"]
+line = "\"They come up out of the water with their eyes on the clay, every one, because you don't look back at a name you've given the river. Then at the top of the rise, where the water's behind the shoulder, they stop the ox and walk out and look back up the valley at that pale scratch on the hill. My door faces the water, so I only see it when I'm up in the stools cutting. Not one of them has ever looked down at me.\""
 +++
 
 A small human woman of the valley, older than the reeve across the water and quicker on her feet, stands in the shallows by the weir with her skirt kilted up and her sleeves wet to the elbow, clearing leaves out of the wattles. A knife hangs from her belt on a cord. She is the far reeve, and the only one who lives on this bank.

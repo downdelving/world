@@ -2,7 +2,7 @@
 name = "Gessa"
 place = "areas/shortweight/places/longhouse"
 called = ["cook"]
-idle = "Gessa knocks the spoon on the pot's rim and looks round. \"It's not ready. It's never ready till they come up. Sit, if you're stopping.\""
+idle = "Gessa takes the long spoon off its peg, knocks it on the pot's rim, hangs it back and looks round. \"It's not ready. It's never ready till they come up. Sit, if you're stopping.\""
 
 [[topics]]
 words = ["peas", "pea", "crock", "crocks", "full", "count", "counting"]
@@ -37,4 +37,4 @@ words = ["dallow", "slate", "meal", "sack", "sacks", "salt"]
 line = "\"Dallow chalks every sack against the company coming up the hill. I cook every sack going down their throats, and nobody chalks that. Between the two of us the meal's counted once and eaten once, and I know which I'd rather.\""
 +++
 
-A hill dwarf with a broad, scalded forearm and her sleeves pinned up past the elbow stands at the hearth end of the longhouse, stirring the company's pot with a spoon as long as she is. Her hair is bound back in a cloth gone brown with smoke. No digger's mark is burned into the post of any bunk near her; she sleeps, she says, wherever the fire is.
+A hill dwarf with a broad, scalded forearm and her sleeves pinned up past the elbow stands at the hearth end of the longhouse, working a rag round the crusted rim of the company's pot. The long spoon hangs on its peg at her elbow, as long as she is, its bowl worn lopsided by her hand. Her hair is bound back in a cloth gone brown with smoke. No digger's mark is burned into the post of any bunk near her; she sleeps, she says, wherever the fire is.

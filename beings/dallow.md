@@ -28,6 +28,10 @@ words = ["bench", "mending", "end of the mending", "pebble", "pebbles", "thirtee
 line = "\"I cut that bench the summer their rock reached it. Thirteen miles of ruts, then the ox gets her breath, then one good mile. The pebbles on the stone aren't mine. Valley folk leave a river stone there going up, for the road. The company's pale ones turned up after, and nobody's owned to them.\""
 
 [[topics]]
+words = ["winter", "foot stone", "trough", "argue", "argument", "argued", "count", "snow", "left"]
+line = "\"The winter the snow caught me on the road, they let me sit the foot stone and hear the count. No speaking till the company's done, Nebb said, so I sat. Brask said leave it. Rusk stood up and said it louder. Nebb said they owe the house. Not one of them said a word about my slate, and they'd all eaten off it that week. By the time the lamp wanted filling I could see the company was never going to be done, so I went and slept in the longhouse. I've not sat that stone since. Nobody's asked me to.\""
+
+[[topics]]
 words = ["kerbstone", "first water", "kept", "ford"]
 line = "\"We keep ours at the ford. You say the name over the water as the wheels go through, and the water takes it on down. Up here they pour it on a stone and keep it. I wouldn't tell them who I name, either. That's one thing the company and I agree on.\""
 +++

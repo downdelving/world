@@ -17,8 +17,8 @@ text = "Under the cut bank the water is deep, slow and the color of strong tea, 
 [[features]]
 name = "spit"
 text = "The inside of the turn, a long tongue of gravel and sand where the river slows and sets down what it carries. A line of wrack runs along it at the height of the last high water: reed, black leaves, alder cones, a hen's feather. Above the line the sticks lie bleached and dry; below it they are dark and soft. A few are cut at one end, clean, as hazel is cut on the far reeve's stools."
-mark = "You drag a bleached branch up off the wet gravel and lay it above the wrack line, where it will dry out for somebody's fire. The river can have it back at the next high water, if it rises that far."
-marked = "The branch you dragged up is where you laid it, above the wrack line, a little grayer. Nobody has carried it off to burn, and the river has not come up for it yet."
+mark = "You drag a dark, wet branch up off the gravel below the wrack line and lay it above, among the bleached ones, where it will dry out for somebody's fire. The river can have it back at the next high water, if it rises that far."
+marked = "The branch you dragged up is where you laid it, above the wrack line, paler than it was and drying. Nobody has carried it off to burn, and the river has not come up for it yet."
 
 [[features]]
 name = "basket"

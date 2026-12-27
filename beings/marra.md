@@ -38,7 +38,7 @@ line = "\"Eels, in the autumn, when they run downriver in the dark of the moon. 
 
 [[topics]]
 words = ["bend", "spit", "willow", "old trap", "old basket", "crushed", "pool", "cut bank"]
-line = "\"That trap on the spit was there before my weir was. Willow, and wound backwards, by somebody who wasn't taught where I was taught. It came down from above, then, past the ford and past my wattles, in a flood before I'd built them. Nobody up the valley sets willow. I've never dug it out to see whose it was. Some things the river sets down, you leave where it set them.\""
+line = "\"That trap on the spit was there before my weir was. Willow, and wound backwards, by somebody who wasn't taught where I was taught. It came down from above, then, past the ford and over where my wattles stand now, in a flood before I'd built them. Nobody up the valley sets willow. I've never dug it out to see whose it was. Some things the river sets down, you leave where it set them.\""
 
 [[topics]]
 words = ["road", "ruts", "rise", "beyond", "over the rise", "far side", "far bank"]

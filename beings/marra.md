@@ -11,6 +11,7 @@ line = "\"Hames's pegs. He whittles them on that bench, and every so often one c
 [[topics]]
 words = ["posts", "post", "middle post", "middle", "pointed", "flat", "tops", "half", "halves"]
 line = "\"The far half's mine. I cut my tops to a point so the ice goes by them in a hard winter. He cuts his flat so a heron has somewhere to stand, he says. The middle one we've each trimmed from our own end, and neither of us has been to the other's end of it. Carters touch it going over. I don't know who started that.\""
+asks = ["The middle post, the half that's yours?", "Why are your posts pointed?"]
 
 [[topics]]
 words = ["hames", "near reeve", "bell", "horn", "neighbor", "neighbors"]
@@ -35,10 +36,12 @@ line = "\"My stools. The weir came off them, and the wattle at both ends of the 
 [[topics]]
 words = ["weir", "eel", "eels", "trap", "wattles", "basket", "catch", "catches"]
 line = "\"Eels, in the autumn, when they run downriver in the dark of the moon. The rest of the year it catches whatever the river has finished with, and I clear it every morning so the water doesn't back up. Some of what it catches I throw back. Some I keep.\""
+asks = ["Eels in the basket?", "What does the weir catch?"]
 
 [[topics]]
 words = ["bend", "spit", "willow", "old trap", "old basket", "crushed", "pool", "cut bank", "half buried", "buried basket", "buried trap", "on the spit", "at the bend", "by the bend", "willow trap", "willow basket", "crushed basket", "crushed trap", "whose basket", "whose trap"]
 line = "\"That trap on the spit was there before my weir was. Willow, and wound backwards, by somebody who wasn't taught where I was taught. It came down from above, then, past the ford and over where my wattles stand now, in a flood before I'd built them. Nobody up the valley sets willow. I've never dug it out to see whose it was. Some things the river sets down, you leave where it set them.\""
+asks = ["There is a half-buried basket on the spit. Do you know whose it was?", "Who wove the trap at the bend?", "Whose basket is that, down at the bend?", "What of the willow trap?"]
 
 [[topics]]
 words = ["road", "ruts", "rise", "beyond", "over the rise", "far side", "far bank"]

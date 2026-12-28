@@ -11,6 +11,7 @@ name = "beech"
 text = "A beech at the road's edge, broader than any near it, its gray bark cut all over with carters' marks from knee height to the height of a raised hand: rings, strokes, crosses, a wheel, a hook, each no bigger than a thumbnail when it was cut. Beech bark keeps every cut, and as the trunk thickens each cut spreads with it, so the old marks have widened into dark, blurred scars among the small sharp new ones, and the oldest of all, low on the trunk where a seated carter's hand would reach, are as wide as a palm. Nobody has cut beside those. On the road side, at hip height, the bark is rubbed smooth where hands go past it."
 mark = "You pick a chip of the company's pale rock out of the rut, find a clear patch of bark below the newest marks, and scratch a small mark of your own into the gray with its edge. Then you put the chip in the rut again where you found it. As the trunk thickens your mark will spread and blur like the others, more slowly than anyone here will see."
 marked = "Your mark is on the beech below the newest ones, small and pale where the gray was scratched away. It has not spread yet. Nobody has cut beside it."
+keepsake = "Pale grit of the company's rock in the creases of your thumb and forefinger, from the chip you scratched your mark into the beech with and put back in the rut. The chip stayed on the road, and the grit came with you."
 
 [[features]]
 name = "ruts"

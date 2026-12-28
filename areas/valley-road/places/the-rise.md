@@ -6,6 +6,11 @@ name = "down"
 to = "areas/valley-road/places/the-far-bank"
 description = "Back down the ruts between the hazel stools to the yellow clay, the far reeve's weir and the water."
 
+[[exits]]
+name = "over"
+to = "areas/valley-road/places/the-beech-wood"
+description = "Over the crest and down the long open slope on the far side, where the ruts go in under the beeches."
+
 [[features]]
 name = "crest"
 text = "A flat of bare, hard earth on the top of the rise, wide enough for two carts side by side, where hooves and wheels have trodden the grass out. From its back edge, toward the river, a single path goes a dozen paces out to where the slope begins to fall, and stops. At its end the grass is worn to the earth in a ring a little wider than a pair of boots."

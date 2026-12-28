@@ -20,6 +20,7 @@ name = "shingle"
 text = "A bank of river stones on the near side, where the road comes out of the water: dark, rounded, none bigger than a fist, wet ones shining among dry. Above the waterline the bank has been picked over, and there are hollows in it the size of a palm, some fresh, some grassed. A worn path runs from it to the road."
 mark = "You choose a dark, water-rounded stone from the shingle and put it in your pocket, for the road up. Valley folk going up leave one on a mile stone. Which one, they leave to you."
 marked = "The dark river stone is still in your pocket, cold and smooth, carried for the road up the way valley folk carry theirs. Its hollow in the shingle has already begun to fill."
+keepsake = "A dark, water-rounded stone from the shingle at the ford, no bigger than a fist and cold in the pocket. Valley folk carry one up the road and leave it on a mile stone. You have left yours on none yet."
 
 [[features]]
 name = "stone"

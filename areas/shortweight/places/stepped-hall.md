@@ -25,6 +25,7 @@ name = "notches"
 text = "Each cut is the width of a thumbnail, and they run in rows along the underside of the lip. They are cut in groups of seven, not the fives the company cuts on its own tally post. They are thickest at the stations nearest the door. The newest are sharp; the oldest are worn almost smooth by hands."
 mark = "You crouch at the station nearest the door, put your thumb under the lip and count the row by touch, a group at a time, as whoever cut it must have read it: nine sevens and three over. The three over are sharp. From where you crouch you can feel every notch and see none of them."
 marked = "You find your station again by touch, nearest the door, and count it under your thumb: nine sevens and three over, as you counted it before."
+keepsake = "A count you have never seen: nine sevens and three over, felt by thumb under the counter's lip at the station nearest the door. The three over were sharp. The company reads every row of them as short weight."
 
 [[features]]
 name = "stair"

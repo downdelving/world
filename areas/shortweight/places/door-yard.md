@@ -17,6 +17,11 @@ to = "areas/shortweight/places/longhouse"
 description = "The other way along the hillside from the well, to a long turf roof dug into the slope, with smoke coming up through it."
 
 [[exits]]
+name = "up"
+to = "areas/shortweight/places/shaft-head"
+description = "A trodden track up the turf beside the great door, to the open hillside above the hall."
+
+[[exits]]
 name = "road"
 to = "areas/shortweight/places/the-tip"
 description = "The edge of the yard, where the company tips its spoil and the mended road comes up."

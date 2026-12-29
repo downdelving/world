@@ -28,9 +28,45 @@ marked = "Your mark is still on the underside of the foot stone, small, where yo
 
 [[features]]
 name = "cups"
-text = "Along the trough's outer lip, one before each seat, a small round cup is ground into the stone, the width of a thumb and as deep as a knuckle. At the winter count, whoever holds with the one speaking lets a drop of water fall into the cup before that speaker's seat, and by the end of the night the lip shows which seats are wet. The cups nearest the windlass are ground deepest. The cup before the foot stone is ground as deep as any of them. Now they are all dry, with grit in their bottoms."
+text = "Along the trough's outer lip, one before each seat, a small round cup is ground into the stone, the width of a thumb and as deep as a knuckle. At the winter count, whoever holds with the one speaking lets a drop of water fall into the cup before that speaker's seat, and by the end of the night the lip shows which seats are wet. The cups nearest the windlass are ground deepest. The cup before the foot stone is ground as deep as any of them. Now they are all dry, with grit in their bottoms. Each can be told by the seat behind it: Rusk's and Brask's facing each other nearest the windlass, Hodda's beside Rusk's, Nebb's halfway down, and Pell's and Ivvet's among the rough stones."
 mark = "You wet a finger in the trough and let a drop fall into one of the dry cups along the lip, before the seat of whoever you hold with. It is not winter, and nobody at the trough is counting. If anyone saw whose cup it was, they say nothing."
 marked = "The cup you wet is dry again, with grit in its bottom like the rest. The water was gone long before anyone came to look. Whose seat it stood before, only you know."
+
+[[features]]
+name = "rusks-cup"
+text = "The cup before the seat nearest the windlass on the near side, where Rusk sits. It is ground the deepest on the lip, and the stone around it is a shade darker than the rest, as if it is often wet in winter. Rusk's mark is scratched on the seat's edge behind it."
+mark = "You let a drop fall into the cup before Rusk's seat. It is so deep that the drop only darkens the grit at its bottom. You have held with Rusk: the company opened a shut house and is owed for it, and a day carried is a day dug."
+marked = "Rusk's cup is dry again, the deepest on the lip. Your drop was gone long before anyone came to count, but you know whose seat it stood before."
+
+[[features]]
+name = "brasks-cup"
+text = "Across the trough from Rusk's, the other seat nearest the windlass, worn the hollowest of all, with Brask's mark on its edge. Its cup is ground nearly as deep as Rusk's. The seat is empty most days; Brask is in the Weigh Room, counting."
+mark = "You let a drop fall into the cup before Brask's empty seat. You have held with Brask, who talks first every winter and says the same two words: leave it. Some debts you don't go looking for."
+marked = "Brask's cup is dry again. He wasn't sitting there to see you wet it, and he would say that proves nothing either way."
+
+[[features]]
+name = "hoddas-cup"
+text = "The cup before Hodda's seat, beside Rusk's on the near side and worn as hollow. It is as deep as his. The lip beside it has been scraped clean of moss with a blade, here and nowhere else along the trough."
+mark = "You let a drop fall into the cup before Hodda's seat. She speaks least at the count and cuts no line, so it is hard to say what you have held with: perhaps only that nothing is settled until it is agreed."
+marked = "Hodda's cup is dry again. What you held with when you wet it, she has never said in your hearing."
+
+[[features]]
+name = "nebbs-cup"
+text = "Halfway down the trough, between the hollow seats and the rough ones, a seat with Nebb's mark on its edge. Its cup is of a middling depth. A frayed end of windlass rope is tucked under the seat's edge beside it, saved for splicing."
+mark = "You let a drop fall into the cup before Nebb's seat. You have held with Nebb: the company owes the house for every stone it took, and he would sooner know by whom it will be asked to pay."
+marked = "Nebb's cup is dry again, halfway down the lip. Your drop was gone by morning, as every drop is."
+
+[[features]]
+name = "pells-cup"
+text = "Down the trough, where the stones are still rough, a seat with Pell's mark on its edge. His column stopped in the third summer, and his seat has stayed where that left it. Its cup is shallow, and the grit in it lies smooth and pale, as if nothing has stirred it in a long while."
+mark = "You let a drop fall into the cup before Pell's seat. The pale grit in its bottom goes dark at once. You have held with Pell, who carries every basket up the steps and has asked not to be counted on the post for it."
+marked = "Pell's cup is dry again, its grit pale. If anyone else has ever wet it, the grit doesn't show it."
+
+[[features]]
+name = "ivvets-cup"
+text = "The last marked seat before the foot stone, the roughest of them, with Ivvet's mark scratched fresh on its edge. Its cup is the shallowest on the lip, a knuckle deep and no deeper, its sides still sharp from the grinding."
+mark = "You let a drop fall into the cup before Ivvet's seat, the last before the foot stone. You have held with Ivvet: what's dug is the company's, a notch is a claim and not a debt, and nobody owes anybody."
+marked = "Ivvet's cup is dry again, as shallow as ever. If the company grinds the cups as the columns grow, it will deepen as hers does."
 +++
 
 A ring of fitted stones a little way along the hillside from the great door, with a windlass over it and a trough beside it. The company dug the well in the first summer, and the first stones out of the cut went into its ring. One is broader than the rest and worn smooth on top, where water has been poured every morning since: the kerbstone. Whoever draws the first bucket of the day pours it there and says a name under their breath. Hill dwarves count well-diggers among their kept; which one this water is for, the company tells no one who is not on the tally. The tally post stands by the trough, a squared trunk twice a dwarf's height, cut on all four faces into columns, one for each digger, with that digger's mark at its head. The oldest columns have reached the ground and turned the corner. No line has been cut under any of them, and nothing on the post says who is to pay for the days above. Flat stones are set along the trough for sitting, and it is here, each winter, that the company sits down to argue it.

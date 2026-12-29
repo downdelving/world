@@ -9,7 +9,7 @@ description = "Back down the trodden track beside the great door, to the Door Ya
 [[features]]
 name = "mouth"
 text = "A square mouth in the gray rock, a long arm across, its edges cut as sharp as the corners of the hall below. It goes down at a slant, so that from the lip the eye follows a few lengths of smooth square wall into the dark and no farther. Cold air comes up it steadily, smelling of stone. In the rock either side of the lip are two holes drilled a finger deep, with brown rust in them and nothing else, as if something was pinned across the mouth once and taken off again."
-mark = "You lie on the rock with your head over the lip and say a name down the shaft, any name you like, not loud. The cold air takes it down with the daylight. Nothing comes back up but the air."
+mark = "You lie on the rock with your head over the lip and say a name down the shaft, any name you like, not loud. It goes down with the daylight, against the cold air coming up. Nothing comes back up but the air."
 marked = "You said a name down the shaft, and the shaft has kept it as it keeps the light: going down, with nothing coming back. If anyone at the counter heard a word come down to them, nobody has said so."
 
 [[features]]

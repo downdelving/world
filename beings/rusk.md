@@ -39,6 +39,11 @@ line = "\"Ivvet says it's a claim and nobody owes anybody. She's half right: nob
 [[topics]]
 words = ["kerbstone", "first water", "kept", "dead"]
 line = "\"First water's for the kept, and that's no debt, whatever Nebb tells you. What's owed the dead you pay every morning without arguing. What's owed the living you argue about at the trough.\""
+
+[[topics]]
+words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
+line = "\"Change my mind? Pay me and it's changed. That's no joke. Somebody comes and says what four summers of picks are worth, and pays it, and I cut the line under my own column with my own knife and never stand up at the trough again. Nobody's come. So I stand up. Ask Nebb what would change his, and you'll see which of us is waiting on something that can happen.\""
+asks = ["What would change your mind?", "What would it take to make you agree?"]
 +++
 
 A thick-set hill dwarf with a red-gray beard braided short sits on the seat nearest the windlass, one of those worn hollow, working grease into the windlass crank with his thumb. His mark heads the second column on the tally post's near face, before Hodda's, and its foot is a hand's width from the ground. He has the look of someone keeping his voice for later.

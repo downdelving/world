@@ -34,6 +34,11 @@ line = "\"Our stones are in the valley's ruts, and the reeve at the ford wants p
 [[topics]]
 words = ["tally", "post", "column", "line", "line under"]
 line = "\"Mine's the fourth on the near face, after Hodda's. I'd cut a line under every column tomorrow if it meant the company had agreed to pay what it owes. It wouldn't mean that. A line's for when you know who you owe.\""
+
+[[topics]]
+words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
+line = "\"Knowing who we owe. Give me a name, the house's or whoever drove those wedges, and I'd stop arguing and start asking how to pay. It needn't be a name I like. Rusk wants paying and I want to know whom to pay. If anybody ever came out of that door, we'd both have what we want, and he'd be the more surprised.\""
+asks = ["What would change your mind?", "What would it take to make you agree?"]
 +++
 
 A lean hill dwarf, gray in the beard, sits on one of the flat stones round the trough with a length of windlass rope across his knees, splicing a new eye into its end. His mark heads the fourth column on the post's near face, after Hodda's, and his stone at the trough is halfway down it, between the long columns and the short.

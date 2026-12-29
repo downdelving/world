@@ -16,6 +16,11 @@ words = ["great door", "door", "wedges", "wedge", "seam"]
 line = "\"Driven from within, and well driven. By my people, if you want my guess, and you'll get no thanks for it on this hill. What they shut in, or shut out, I don't know. Nobody who knew has come out to say.\""
 
 [[topics]]
+words = ["shaft", "shaft head", "mouth", "above the hall", "up the hill", "hillside", "breathes"]
+line = "\"I've been up to the mouth of it. That's the nearest I've come to inside, and it's near enough. Lie with your head over the lip and the house breathes on you, cold, the way a deep house does. Whoever cut it meant the day to come down to the counter and the rain not to. Somebody pinned a thing across it once, and somebody took it off. I can't tell you who did either.\""
+asks = ["Have you been up to the shaft?", "What's up at the head of the shaft?"]
+
+[[topics]]
 words = ["doorway", "low door", "hole", "cut", "hall", "go in"]
 line = "\"You don't go into a house through its wall. They did, and called the hall theirs, and they cut it four summers and called that a debt. I've not been through their hole, and I won't.\""
 

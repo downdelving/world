@@ -16,6 +16,16 @@ words = ["cellar", "face", "dig", "digging", "down", "deep", "cut"]
 line = "\"A cellar. That's what the company says, so that's what I say. Ask me how deep a cellar wants to be, and I'll ask you how deep you've seen one go.\""
 
 [[topics]]
+words = ["hope", "hoping", "stroke", "next stroke", "turn up", "strike"]
+line = "\"Rock, and then more of it. That's what a stroke turns up, and a notch at sundown for the day. If one ever rings instead of biting, I'll stop, and fetch Brask, and you'll know it, because the whole hill will. It hasn't rung yet.\""
+asks = ["What do you hope the next stroke will turn up?", "What are you hoping to strike?"]
+
+[[topics]]
+words = ["pell", "carrier", "carries", "carrying", "carried", "his days"]
+line = "\"Pell takes up what I cut, and he's quicker on those steps with one hand than I'd be with two. He won't have his carrying cut on the post. If the chalk were mine, I'd chalk him a stroke at the head of the steps for every basket he takes up, and not ask him. It isn't mine. Hodda holds the knife, and the knife cuts for picks.\""
+asks = ["What do you make of Pell's days?", "Should Pell's carrying count?"]
+
+[[topics]]
 words = ["bend", "ring", "chalk", "dressed stone", "mountain dwarves"]
 line = "\"We came on that wall and went around it. Nobody wanted to be the one who put a pick through mountain-dwarf work. Somebody chalked a ring on it, and somebody else rubbed it half out. Not me, either time.\""
 

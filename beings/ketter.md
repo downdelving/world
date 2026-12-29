@@ -20,6 +20,11 @@ words = ["doorway", "low door", "hole", "cut", "hall", "go in"]
 line = "\"You don't go into a house through its wall. They did, and called the hall theirs, and they cut it four summers and called that a debt. I've not been through their hole, and I won't.\""
 
 [[topics]]
+words = ["rubbing", "rubbed", "cloth", "scrap of cloth", "my rubbing", "chalk rubbing", "drawn them", "drawn right"]
+line = "\"Hold it to the light, then.\" Ketter looks a long time before he speaks. \"That's drawn right. I can't read it, so don't ask me to. But look how it goes: a ring, then the ring and a stroke, then two rings, and every sign after is the one before it with something put to it. That's not a name or a word. That's a count, going up. My grandmother's weights were marked by putting to, though never with these. Whoever cut them counted from the smallest. That much I'll swear to.\""
+asks = ["I have a chalk rubbing of the signs. Can you read it?", "Will you look at my rubbing of the Weigh Room signs?"]
+
+[[topics]]
 words = ["signs", "hollows", "weigh room", "eye"]
 line = "\"Every hill dwarf on this hill has asked me to read them, as if I'd know. I don't. I haven't seen them, and nobody's drawn them for me right. If they're ours, they're older than any hand I learned from.\""
 

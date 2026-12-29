@@ -4,6 +4,11 @@ place = "areas/shortweight/places/well"
 idle = "Rusk leans back against the windlass post and folds his arms. \"You'll want the other side of it, then. Nebb's had you already, I'd guess. Go on.\""
 
 [[topics]]
+words = ["pell", "carrying", "carried", "carrier", "carriers", "day carried", "a day carried"]
+line = "\"Because every stone of that cut went out to the ruts on Pell's back, and a day carried is a day dug. I say so every winter, and he won't wet my cup for it. He's asked me not to cut his carrying on the post, and I don't, since it's his column and not mine. But when they come to pay, I'll tell them about Pell's baskets before I tell them about my own days.\""
+asks = ["Why should Pell's carrying count on the post?", "Does a day carried count?"]
+
+[[topics]]
 words = ["owes us", "owe us", "opening", "opened", "open", "house", "paid", "paying", "worth"]
 line = "\"We opened a shut house. Four summers with picks beside a door nobody would answer, and now the hall is swept and dry, and air goes in where none went. Whoever comes back to it finds it kept, not fallen in. That's worth paying for, and when they come, I'll show them the post.\""
 

@@ -29,6 +29,11 @@ words = ["notches", "counter", "lip", "sevens", "seven", "station"]
 line = "\"I set the basket on the lip by the door to get my breath, every trip, and my thumb's under it before I know. Nine sevens and three over, at that station. Whoever kept that count stood where I stand, on the low side by the door, with a load. I'd like to think they were counting loads. Brask says they were counting what was short. Could be the same thing.\""
 
 [[topics]]
+words = ["if the chalk", "your chalk", "own tally", "own count", "own column", "carriers count", "carriers tally", "what would you count"]
+line = "\"If the chalk were mine? I'd not take it to the post. The post is for what came out of the hill. I'd count loads, not days, and I'd count them where I set each one down for breath, on the lip by the door, under my thumb. Somebody's count is there already, nine sevens and three over, and I'd as soon not start a second beside it. The handles keep mine well enough. Nobody has to agree with a rope.\""
+asks = ["What would you count if the chalk were yours?", "Where would the carriers keep their own tally?"]
+
+[[topics]]
 words = ["cellar", "deep", "how deep", "digging toward", "ivvet"]
 line = "\"Ivvet says a cellar, because the company says so. I carry what comes up. What it's coming up out of isn't mine to name, and I don't go down any farther than the baskets.\""
 +++

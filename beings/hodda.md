@@ -38,6 +38,11 @@ line = "\"I've stood in that room once. A lamp hung from that eye, I'd say, to s
 [[topics]]
 words = ["cut", "doorway", "spoil", "summers", "dig", "well"]
 line = "\"We dug the well the first summer, and the first stones out of the cut went into its ring. You don't start a debt without water. Four summers it took, beside a door we couldn't open, and the spoil went into the road's ruts.\""
+
+[[topics]]
+words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
+line = "\"It isn't my mind that wants changing. I hold the knife; I don't choose the line. The winter every seat says the same, whichever way they say it, I'll cut a line under every column the next morning, before the first water. I've told them so. Each of them hears it as the others coming round.\""
+asks = ["What would change your mind?", "What would it take to make you agree?"]
 +++
 
 A broad hill dwarf in a leather apron sits on the trough's edge with a tally knife across her knees, working grit from its blade with her thumb. Her mark heads the third column on the post's near face. Each morning she draws the first bucket, and the kerbstone at her feet is dark and worn smooth with the pouring.

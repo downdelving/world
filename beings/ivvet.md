@@ -40,6 +40,11 @@ line = "\"Brask says leave it. Brask's column has turned the corner, so he's ear
 [[topics]]
 words = ["kerbstone", "first water", "kept", "hodda", "brask"]
 line = "\"I draw the first bucket when it's my morning, and I say the name over the kerbstone and mean it. That's what's owed to the kept. The post's another thing, whatever Hodda tells you.\""
+
+[[topics]]
+words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
+line = "\"A stroke that rings. Then it's no cellar, and nobody can say what's dug is ours without knowing what we've dug into. I'd have to sit down at the trough with the rest of them and argue who it's owed to, and I'd hate it. Till then it's a claim, and I'll go on making it longer.\""
+asks = ["What would change your mind?", "What would it take to make you agree?"]
 +++
 
 A young hill dwarf in a sweat-dark shirt, chalk dust to the elbows, working the face with a short pick in quick, low strokes. A stub of chalk hangs on a cord at her neck. Her mark heads the newest column on the tally post's far face, and it is still the shortest there.

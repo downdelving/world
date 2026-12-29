@@ -38,6 +38,11 @@ line = "\"Walled from the other side, and well walled. I'd leave it. Some debts 
 [[topics]]
 words = ["mountain dwarves", "builders", "hall", "counter"]
 line = "\"Mountain dwarves cut this, square and fine. We'd have made it lower and been glad of it. Whatever they weighed here, they weighed it for someone standing on the high side.\""
+
+[[topics]]
+words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
+line = "\"Nothing you could bring me. If somebody read the signs over those hollows and told me whose weights they were, I'd know who kept the count under that lip, and I'd have to say so at the trough, and it wouldn't be leave it. That's why I'd sooner nobody read them. I'm not proud of that. Seven, eight.\""
+asks = ["What would change your mind?", "What would it take to make you agree?"]
 +++
 
 An old hill dwarf with a knotted counting cord at his belt crouches by the shelf of hollows, running a finger round the rim of each in turn and moving a knot along the cord as he goes. His column on the tally post is one of those that has turned the corner.

@@ -36,6 +36,11 @@ asks = ["What would you count if the chalk were yours?", "Where would the carrie
 [[topics]]
 words = ["cellar", "deep", "how deep", "digging toward", "ivvet"]
 line = "\"Ivvet says a cellar, because the company says so. I carry what comes up. What it's coming up out of isn't mine to name, and I don't go down any farther than the baskets.\""
+
+[[topics]]
+words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over", "wet a cup", "wet his cup", "wet your cup"]
+line = "\"Being asked. Nobody at the trough has ever asked the carriers anything. They argue over my days, and Rusk talks about my baskets, and I sit down among the rough stones with my cup dry. If the company asked me once what a load was worth, I'd tell them, and I'd wet somebody's cup that night. I won't say whose.\""
+asks = ["What would change your mind?", "What would make you wet a cup?"]
 +++
 
 A hill dwarf, broad in the back and short in the neck, sits on the low side's floor between the head of the crooked steps and the low doorway, with a full basket of spoil set on the counter's lip beside him. His right hand is bound in a strip of leather, and its fingers do not close. The basket's rope handles are dark, and the leather pad on his shoulder darker. His mark heads a column on the tally post's far face that stops a long way short of the ground.

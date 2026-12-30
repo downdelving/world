@@ -3,8 +3,8 @@ name = "The Ford"
 
 [[exits]]
 name = "up"
-to = "areas/valley-road/places/mendings-end"
-description = "Back up the valley's ruts, thirteen miles by the stones, to the bench and the end of the company's mending."
+to = "areas/valley-road/places/the-seventh-stone"
+description = "Back up the valley's ruts, seven miles by the stones, to the spring and the table at the seventh stone, halfway to the end of the company's mending."
 
 [[exits]]
 name = "across"

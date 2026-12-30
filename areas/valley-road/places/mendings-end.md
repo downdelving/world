@@ -8,8 +8,8 @@ description = "Up the mended mile, on the company's pale rock, to the tip and th
 
 [[exits]]
 name = "down"
-to = "areas/valley-road/places/the-ford"
-description = "On down the valley's own ruts, past the strip fields, thirteen miles by the stones to the ford and its smoke."
+to = "areas/valley-road/places/the-seventh-stone"
+description = "On down the valley's own ruts, past the strip fields, six miles by the stones to the spring and the table at the seventh stone, halfway to the ford."
 
 [[features]]
 name = "ruts"

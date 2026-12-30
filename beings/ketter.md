@@ -36,6 +36,11 @@ line = "\"Every hill dwarf on this hill has asked me to read them, as if I'd kno
 [[topics]]
 words = ["tally", "post", "column", "debt", "pay", "company", "hodda"]
 line = "\"Hodda brings me water and won't tell me the name she says over her stone. That's fair. I don't tell her mine. As for their post: a notch for every day, and not one of them ever asked whose rock it was.\""
+
+[[topics]]
+words = ["first water", "kerbstone", "bucket", "poured", "well digger", "well diggers"]
+line = "\"For one of their well diggers, I'm told, and whose name they don't say. Not to me, and I don't press. Hodda pours hers at first light and I pour mine at dusk, and neither of us has asked the other. Mine goes on a door that was shut from inside. Hers goes on a stone they cut out of this house's wall to make their hole. I'd say we're both pouring on the house, one way or the other. She'd say I'm wrong about hers.\""
+asks = ["Who is the first water poured for?", "Is your oil like their first water?"]
 +++
 
 A mountain dwarf, narrower than the hill dwarves and grayer, sits on a folded blanket at the foot of the great door with a pack beside him and a small stoppered jar in his lap. He came up the mended road this spring and is not on the company's tally. He has not gone in by their low doorway, and each evening he pours a little oil on the sill.

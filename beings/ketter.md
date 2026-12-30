@@ -41,6 +41,16 @@ line = "\"Hodda brings me water and won't tell me the name she says over her sto
 words = ["first water", "kerbstone", "bucket", "poured", "well digger", "well diggers"]
 line = "\"For one of their well diggers, I'm told, and whose name they don't say. Not to me, and I don't press. Hodda pours hers at first light and I pour mine at dusk, and neither of us has asked the other. Mine goes on a door that was shut from inside. Hers goes on a stone they cut out of this house's wall to make their hole. I'd say we're both pouring on the house, one way or the other. She'd say I'm wrong about hers.\""
 asks = ["Who is the first water poured for?", "Is your oil like their first water?"]
+
+[[topics]]
+words = ["murmur", "murmuring", "echo", "breath", "breathe in", "listen", "listened", "ear", "comes back", "came back"]
+line = "\"You've heard it, then. When the wind's on the hill the house draws in at the wedges and out at the top, and my oil goes in with the draw. That's why I pour at dusk, when the wind gets up. Say a word into it and the house gives it back, a long while after, from a long way in. A house that big and that empty. I've never said my name into it. I don't know that I want to hear it come back.\""
+asks = ["Have you heard the murmur?", "I spoke into the door and it came back. Why?"]
+
+[[topics]]
+words = ["waiting stone", "waiting", "asked in", "ask me in", "ask you in", "be asked", "unasked"]
+line = "\"Sit on that, and Pell asks you in the next time he comes by with a basket. That's their way, and it's a kind one. It's why I sit here instead. If a hill dwarf asked me into my own people's house, I'd have to say yes or no, and I can't say either. The stone's older than their hole, by the wear. Broken out of a step inside, I'd guess, and set up top side up. You don't wear a step like that in four summers.\""
+asks = ["Why don't you sit on the waiting stone?", "Will they ask me in?"]
 +++
 
 A mountain dwarf, narrower than the hill dwarves and grayer, sits on a folded blanket at the foot of the great door with a pack beside him and a small stoppered jar in his lap. He came up the mended road this spring and is not on the company's tally. He has not gone in by their low doorway, and each evening he pours a little oil on the sill.

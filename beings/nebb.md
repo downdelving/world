@@ -39,6 +39,11 @@ line = "\"Mine's the fourth on the near face, after Hodda's. I'd cut a line unde
 words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
 line = "\"Knowing who we owe. Give me a name, the house's or whoever drove those wedges, and I'd stop arguing and start asking how to pay. It needn't be a name I like. Rusk wants paying and I want to know whom to pay. If anybody ever came out of that door, we'd both have what we want, and he'd be the more surprised.\""
 asks = ["What would change your mind?", "What would it take to make you agree?"]
+
+[[topics]]
+words = ["kerbstone", "first water", "pour", "poured", "bucket", "kept"]
+line = "\"For one of ours who dug wells. When the first bucket's mine I pour it and say the name the company says, the same as Hodda. Then I say one more thing under it: and whoever set this stone first. The kerbstone sat in the house's wall before it sat in our ring. Rusk says the first water's no debt. Mine is. It's the one we pay every morning, and nobody's told me yet whether it's enough.\""
+asks = ["Who is the first water poured for?", "What do you say over the kerbstone?"]
 +++
 
 A lean hill dwarf, gray in the beard, sits on one of the flat stones round the trough with a length of windlass rope across his knees, splicing a new eye into its end. His mark heads the fourth column on the post's near face, after Hodda's, and his stone at the trough is halfway down it, between the long columns and the short.

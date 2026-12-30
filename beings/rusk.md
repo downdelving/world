@@ -39,6 +39,7 @@ line = "\"Ivvet says it's a claim and nobody owes anybody. She's half right: nob
 [[topics]]
 words = ["kerbstone", "first water", "kept", "dead"]
 line = "\"First water's for the kept, and that's no debt, whatever Nebb tells you. What's owed the dead you pay every morning without arguing. What's owed the living you argue about at the trough.\""
+asks = ["Who is the first water poured for?"]
 
 [[topics]]
 words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]

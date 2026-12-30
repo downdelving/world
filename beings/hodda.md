@@ -10,6 +10,7 @@ line = "\"One column a digger, one notch a day of the cut. Mine's the third on t
 [[topics]]
 words = ["kerbstone", "first water", "pour", "poured", "bucket", "kept", "well digger"]
 line = "\"First water to the kerbstone, before any of us drinks. The kept go on while someone remembers them, and this one dug wells. Whose name I say over it is the company's, and you're not on the tally. Don't take it ill. It isn't mine to give.\""
+asks = ["Who is the first water poured for?"]
 
 [[topics]]
 words = ["whose name", "what name", "which name", "the name", "her name", "his name"]

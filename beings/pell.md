@@ -41,6 +41,11 @@ line = "\"Ivvet says a cellar, because the company says so. I carry what comes u
 words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over", "wet a cup", "wet his cup", "wet your cup"]
 line = "\"Being asked. Nobody at the trough has ever asked the carriers anything. They argue over my days, and Rusk talks about my baskets, and I sit down among the rough stones with my cup dry. If the company asked me once what a load was worth, I'd tell them, and I'd wet somebody's cup that night. I won't say whose.\""
 asks = ["What would change your mind?", "What would make you wet a cup?"]
+
+[[topics]]
+words = ["waiting stone", "asked in", "ask me in", "ask you in", "be asked", "unasked", "come in"]
+line = "\"Were you sat on the stone? Then I'll have gone by you with a basket on my back and my eyes on my feet, and that's a poor way to keep a door. Come in out of the wind. There, you're asked.\" He looks at the hall around you. \"You're in already, I know. It counts all the same. Nobody minds who comes in unasked. We only mind that nobody asked.\""
+asks = ["Will you ask me in?", "I sat on the waiting stone. Nobody came out."]
 +++
 
 A hill dwarf, broad in the back and short in the neck, sits on the low side's floor between the head of the crooked steps and the low doorway, with a full basket of spoil set on the counter's lip beside him. His right hand is bound in a strip of leather, and its fingers do not close. The basket's rope handles are dark, and the leather pad on his shoulder darker. His mark heads a column on the tally post's far face that stops a long way short of the ground.

@@ -37,6 +37,20 @@ text = "Iron, square in section, a thumb's width where the tips show. There are 
 [[features]]
 name = "sill"
 text = "The great door's sill, one long block of the same gray stone. At its middle the stone is darker in a patch the size of two hands, and it smells faintly of lamp oil. The company's spoil has been swept back from the sill there, though nowhere else along the door."
+
+[[features]]
+name = "seam"
+text = "Close to, the seam between the slabs is a dark line no wider than a hair, and the great door is silent. But when the wind is on the hill above, a low murmur comes from the seam where the wedges go through, rising and falling with the gusts, like breath drawn slowly through teeth. It is loudest at the lowest wedge, just above the sill. A pinch of dust held there leans toward the stone. On a still day there is nothing to hear."
+mark = "You kneel at the lowest wedge, put your ear to the cold stone and wait for the wind. When it comes, the door draws its breath in past your ear, and the smell of lamp oil goes in with it. You say a word into the seam, quietly. A long while after, faint and from a long way in, the word comes back."
+marked = "You knelt here once and spoke into the seam, and the house gave your word back a long while after. The murmur at the lowest wedge rises and falls as it did. Whatever else is in there, there is room for a word to go a long way and come back."
+keepsake = "The slow murmur of the great door drawing breath at its lowest wedge when the wind is on the hill, the smell of lamp oil going in with it, and your own word coming back out of the seam, faint, a long while after you said it."
+
+[[features]]
+name = "waiting-stone"
+text = "A block of spoil set on end beside the low doorway, on the yard side, with a flat stone before it for the feet. It faces the doorway, not the road. Its top is worn smooth and pale and a little hollow, more than a stone set out four summers ago should be, and the flat stone is scuffed bare where heels have rested on it. Hill dwarves keep low doors and ask a stranger in. Whoever waits on this stone has not been asked yet. It is a courtesy, not a gate: nobody stops a stranger who goes in unasked."
+mark = "You sit on the waiting stone with your feet on the flat stone before it, and face the low doorway, and wait to be asked in. Cold air comes out of the doorway. Nobody comes out of it while you sit. The hollow in the stone's top fits you, as it has fitted others who waited before you."
+marked = "You have waited on this stone once, to be asked in. Whether anyone ever came out and asked you, the stone keeps no count. Its top is as smooth as it was."
+keepsake = "The smooth, hollowed top of the waiting stone by the low doorway at Shortweight, where a stranger sits to be asked in, facing the doorway and the cold air that comes out of it."
 +++
 
-The mended road ends here, at a door that does not open. Two slabs of gray stone, three times a dwarf's height, stand shut in the hillside; the seam between them shows the tips of iron wedges driven from within. A company of hill dwarves, who call the place Shortweight, has cut its own way in beside them: a doorway so low that a tall visitor must stoop. The cut took four summers. Its spoil fills the road's ruts for a mile back, and its cost is notched on a tally post by the company's well, in a column for each digger, all still growing. Each morning the first water drawn is poured on the kerbstone before anyone drinks.
+The mended road ends here, at a door that does not open. Two slabs of gray stone, three times a dwarf's height, stand shut in the hillside; the seam between them shows the tips of iron wedges driven from within. A company of hill dwarves, who call the place Shortweight, has cut its own way in beside them: a doorway so low that a tall visitor must stoop. The cut took four summers. Its spoil fills the road's ruts for a mile back, and its cost is notched on a tally post by the company's well, in a column for each digger, all still growing. Each morning the first water drawn is poured on the kerbstone before anyone drinks. Beside the low doorway a block of spoil stands on end for a stranger to wait on. When the wind is on the hill, the great door murmurs at its seam.

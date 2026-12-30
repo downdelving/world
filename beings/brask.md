@@ -43,6 +43,11 @@ line = "\"Mountain dwarves cut this, square and fine. We'd have made it lower an
 words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
 line = "\"Nothing you could bring me. If somebody read the signs over those hollows and told me whose weights they were, I'd know who kept the count under that lip, and I'd have to say so at the trough, and it wouldn't be leave it. That's why I'd sooner nobody read them. I'm not proud of that. Seven, eight.\""
 asks = ["What would change your mind?", "What would it take to make you agree?"]
+
+[[topics]]
+words = ["flag", "flagstone", "knock", "knocks", "knocking", "rocks", "rocking", "under the eye", "the floor", "iron bar", "bar"]
+line = "\"Knocked the day we opened the room, and it's knocked every day since, twice, every time somebody stands under that eye. Gessa wanted it up the first week. I said leave the room as we found it until we'd agreed what it was, and we've agreed nothing, so it's down. If you've tipped it, don't tell me what you saw. Seven, eight. All right, tell me. Iron? Square? Of course it was.\""
+asks = ["What's under the rocking flag?", "Why has nobody lifted the flag?"]
 +++
 
 An old hill dwarf with a knotted counting cord at his belt crouches by the shelf of hollows, running a finger round the rim of each in turn and moving a knot along the cord as he goes. His column on the tally post is one of those that has turned the corner.

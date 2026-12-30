@@ -35,6 +35,11 @@ line = "\"The two by the door are for whoever's let stay. Not on the tally, not 
 [[topics]]
 words = ["dallow", "slate", "meal", "sack", "sacks", "salt"]
 line = "\"Dallow chalks every sack against the company coming up the hill. I cook every sack going down their throats, and nobody chalks that. Between the two of us the meal's counted once and eaten once, and I know which I'd rather.\""
+
+[[topics]]
+words = ["flag", "flagstone", "knock", "knocks", "weigh room", "under the eye", "lift it", "lifted"]
+line = "\"The one that knocks? I wanted it up the first week. A loose stone in a floor that fine is a lid, and a lid's for lifting. Brask said leave the room as we found it, and the company said wait, and here we are. It would come up with a bar in the time it takes to say so. Nobody's to touch it till we agree. I'll not pretend I don't think about it, stirring.\""
+asks = ["Why did you want the flag lifted?", "What do you think is under the knocking flag?"]
 +++
 
 A hill dwarf with a broad, scalded forearm and her sleeves pinned up past the elbow stands at the hearth end of the longhouse, working a rag round the crusted rim of the company's pot. The long spoon hangs on its peg at her elbow, as long as she is, its bowl worn lopsided by her hand. Her hair is bound back in a cloth gone brown with smoke. No digger's mark is burned into the post of any bunk near her; she sleeps, she says, wherever the fire is.

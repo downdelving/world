@@ -46,7 +46,7 @@ asks = ["What would change your mind?", "What would it take to make you agree?"]
 
 [[topics]]
 words = ["flag", "flagstone", "knock", "knocks", "knocking", "rocks", "rocking", "under the eye", "the floor", "iron bar", "bar"]
-line = "\"Knocked the day we opened the room, and it's knocked every day since, twice, every time somebody stands under that eye. Gessa wanted it up the first week. I said leave the room as we found it until we'd agreed what it was, and we've agreed nothing, so it's down. If you've tipped it, don't tell me what you saw. Seven, eight. All right, tell me. Iron? Square? Of course it was.\""
+line = "\"Knocked the day we opened the room, and it's knocked every day since, twice, every time somebody stands under that eye. Gessa wanted it up the first week. I said leave the room as we found it until we'd agreed what it was, and we've agreed nothing, so it's down. If you've tipped it, don't tell me what you saw. Seven, eight. All right, tell me.\""
 asks = ["What's under the rocking flag?", "Why has nobody lifted the flag?"]
 +++
 

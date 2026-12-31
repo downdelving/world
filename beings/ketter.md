@@ -4,6 +4,11 @@ place = "areas/shortweight/places/door-yard"
 idle = "Ketter looks at you and then back at the door. \"I'm not of the company, if that's who you want. Ask, if you've something to ask.\""
 
 [[topics]]
+words = ["carved door", "carved", "cellar", "false door"]
+line = "\"Cut into the face and not through it? I've not seen it, and I'll not go down under their roof to look. My people cut a door like that where the kept lie, so the kept have a way out and the living have no way in. Whether that's what theirs is, I can't swear from up here. If it is, they've had the sense to leave it be, and the cook, I'm told, to keep the floor before it clear.\""
+asks = ["Have you seen the carved door in the cellar?", "What is a carved door that doesn't open?"]
+
+[[topics]]
 words = ["oil", "pour", "sill", "kept", "dead", "jar"]
 line = "\"A little oil on the sill, each evening. My people keep their dead in stone, deep, and mine were kept in a house like this one. Whether it was this one, I can't swear. I pour here because it's the nearest I can come.\""
 

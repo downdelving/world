@@ -46,6 +46,11 @@ asks = ["What would change your mind?", "What would make you wet a cup?"]
 words = ["waiting stone", "asked in", "ask me in", "ask you in", "be asked", "unasked", "come in"]
 line = "\"Were you sat on the stone? Then I'll have gone by you with a basket on my back and my eyes on my feet, and that's a poor way to keep a door. Come in out of the wind. There, you're asked.\" He looks at the hall around you. \"You're in already, I know. It counts all the same. Nobody minds who comes in unasked. We only mind that nobody asked.\""
 asks = ["Will you ask me in?", "I sat on the waiting stone. Nobody came out."]
+
+[[topics]]
+words = ["steps", "crooked steps", "how many steps", "count the steps", "thirty", "rope", "passing place", "top step"]
+line = "\"Thirty-three going down and thirty-two coming up, and I've gone up them more than anybody. It's the top one. Brask won't count it: that's the mountain folk's floor, he says, and a hole in somebody's floor isn't a step. Ivvet counts it, because we broke it, so it's ours. Going down I count it, and coming up I've no breath to. The rope's on my right coming up, the hand that holds a rope and nothing else. Nebb splices it when it frays. Nobody asked him to, and he's never said he did.\""
+asks = ["How many crooked steps are there?", "Who looks after the rope on the steps?"]
 +++
 
 A hill dwarf, broad in the back and short in the neck, sits on the low side's floor between the head of the crooked steps and the low doorway, with a full basket of spoil set on the counter's lip beside him. His right hand is bound in a strip of leather, and its fingers do not close. The basket's rope handles are dark, and the leather pad on his shoulder darker. His mark heads a column on the tally post's far face that stops a long way short of the ground.

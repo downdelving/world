@@ -3,8 +3,8 @@ name = "The Face"
 
 [[exits]]
 name = "up"
-to = "areas/shortweight/places/stepped-hall"
-description = "The crooked steps back up, toward the hall's daylight."
+to = "areas/shortweight/places/crooked-steps"
+description = "Up the slant to the first bend, where the crooked steps begin, with the hall's daylight at the top of them."
 
 [[features]]
 name = "face"

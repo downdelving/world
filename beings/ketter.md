@@ -56,6 +56,10 @@ asks = ["Have you heard the murmur?", "I spoke into the door and it came back. W
 words = ["waiting stone", "waiting", "asked in", "ask me in", "ask you in", "be asked", "unasked"]
 line = "\"Sit on that, and Pell asks you in the next time he comes by with a basket. That's their way, and it's a kind one. It's why I sit here instead. If a hill dwarf asked me into my own people's house, I'd have to say yes or no, and I can't say either. The stone's older than their hole, by the wear. Broken out of a step inside, I'd guess, and set up top side up. You don't wear a step like that in four summers.\""
 asks = ["Why don't you sit on the waiting stone?", "Will they ask me in?"]
+
+[[topics]]
+words = ["loaf", "bread", "cook", "gessa", "oven"]
+line = "\"The cook's loaf, when nobody's stopping in their door bunks. She sets it on the step outside their low door and I fetch it from there, and no farther. Bread's not a debt, and a cook's not a company. I offered her coin for it once. She said a loaf out of her oven isn't for sale, and put it back on the step.\""
 +++
 
 A mountain dwarf, narrower than the hill dwarves and grayer, sits on a folded blanket at the foot of the great door with a pack beside him and a small stoppered jar in his lap. He came up the mended road this spring and is not on the company's tally. He has not gone in by their low doorway, and each evening he pours a little oil on the sill.

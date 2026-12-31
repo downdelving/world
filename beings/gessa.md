@@ -5,6 +5,11 @@ called = ["cook"]
 idle = "Gessa takes the long spoon off its peg, knocks it on the pot's rim, hangs it back and looks round. \"It's not ready. It's never ready till they come up. Sit, if you're stopping.\""
 
 [[topics]]
+words = ["cellar", "carved door", "carved", "back wall", "clear floor", "onions", "onion"]
+line = "\"We dug it the second summer, for the onions, and hit stone at the far end, and Brask said not a pick on it, and for once nobody argued. Then we saw what was cut on it. I keep the floor before it clear and sweep it when I fetch the barley. A door's a door, even one you can't open. You don't stack sacks across somebody's way. Whose way, don't ask me. I only keep the onions.\""
+asks = ["What is the carved door in the cellar?", "Why do you keep the floor clear before the carved door?"]
+
+[[topics]]
 words = ["peas", "pea", "crock", "crocks", "full", "count", "counting"]
 line = "\"One pea a night, when they've eaten and the pot's scraped. I don't count them. If anybody wants to know what the company owes its cook, they can tip the crock out on the table and count them themselves. Nobody has.\""
 

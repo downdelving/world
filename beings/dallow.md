@@ -32,6 +32,10 @@ words = ["winter", "foot stone", "trough", "argue", "argument", "argued", "count
 line = "\"The winter the snow caught me on the road, they let me sit the foot stone and hear the count. No speaking till the company's done, Nebb said, so I sat. Brask said leave it. Rusk stood up and said it louder. Nebb said they owe the house. Not one of them said a word about my slate, and they'd all eaten off it that week. By the time the lamp wanted filling I could see the company was never going to be done, so I went and slept in the longhouse. I've not sat that stone since. Nobody's asked me to.\""
 
 [[topics]]
+words = ["stopping stick", "hazel stick", "stick", "door bunk", "door bunks", "slept", "longhouse"]
+line = "\"There's a notch on Gessa's stick for me, the snow night. It's the one count on this hill I'm on and don't owe for. I asked her in the morning what the night came to. She said a stranger doesn't pay for a night, and cut the notch, and that was all the reckoning there was. I've never had a reckoning that short, before or since.\""
+
+[[topics]]
 words = ["kerbstone", "first water", "kept", "ford"]
 line = "\"We keep ours at the ford. You say the name over the water as the wheels go through, and the water takes it on down. Up here they pour it on a stone and keep it. I wouldn't tell them who I name, either. That's one thing the company and I agree on.\""
 +++

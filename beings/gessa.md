@@ -45,6 +45,16 @@ line = "\"Dallow chalks every sack against the company coming up the hill. I coo
 words = ["flag", "flagstone", "knock", "knocks", "weigh room", "under the eye", "lift it", "lifted"]
 line = "\"The one that knocks? I wanted it up the first week. A loose stone in a floor that fine is a lid, and a lid's for lifting. Brask said leave the room as we found it, and the company said wait, and here we are. It would come up with a bar in the time it takes to say so. Nobody's to touch it till we agree. I'll not pretend I don't think about it, stirring.\""
 asks = ["Why did you want the flag lifted?", "What do you think is under the knocking flag?"]
+
+[[topics]]
+words = ["oven", "bread", "loaf", "loaves", "bake", "baking", "kept back", "small loaf"]
+line = "\"I bake the day Dallow comes up, when there's meal. Every baking I keep one small loaf back on the oven floor for whoever's stopping in the door bunks. If nobody's stopping by the next baking, it goes out to Ketter at the door with his oil. He won't come under our roof, so the bread goes out to him. He's never said thank you, and he's never left it on the step either.\""
+asks = ["Who is the small loaf in the oven for?", "When do you bake?"]
+
+[[topics]]
+words = ["stopping stick", "hazel stick", "stick", "nights", "eleven", "notched stick"]
+line = "\"Nights stopped. A notch for every night a stranger's slept in the door bunks, since the first autumn. Eleven, and Dallow's is the one in the middle, the snow night. It's not a debt and it's not a tally, whatever it looks like. It's so I can say the door bunks have been good for something, the day the company asks why we keep two blankets folded for nobody. Nobody's asked yet.\""
+asks = ["What does the notched stick by the door count?", "Why do you notch the hazel stick?"]
 +++
 
 A hill dwarf with a broad, scalded forearm and her sleeves pinned up past the elbow stands at the hearth end of the longhouse, working a rag round the crusted rim of the company's pot. The long spoon hangs on its peg at her elbow, as long as she is, its bowl worn lopsided by her hand. Her hair is bound back in a cloth gone brown with smoke. No digger's mark is burned into the post of any bunk near her; she sleeps, she says, wherever the fire is.

@@ -17,6 +17,17 @@ mark = "You cut a short stroke low on the post's far face, apart from the column
 marked = "Your stroke is still there, low on the far face, apart from every column and under no digger's mark. Nobody has cut a line under it, and nobody has cut a second beside it."
 
 [[features]]
+name = "trying-block"
+text = "A stub of the same squared trunk as the post, knee high, set on end at the post's foot. It is the piece sawn off the top when the post was cut to height, and it is just as silver on its sides. Its top is another matter: cut over and over in every direction, short strokes laid across longer ones, so thick that no single cut can be followed and the wood has gone soft and pale in the middle. Nothing on it is in fives, or in columns, or under any mark. An old tally knife, its blade worn narrow with honing, stands point down in one corner for whoever wants to try an edge."
+mark = "You work the old knife out of the block's corner and cut a stroke across the top, among all the others, then push the knife back where it stood. A pale curl of wood comes away under the blade. The stroke is lost in the crosshatch before you have straightened up, and nobody will count it."
+marked = "You look for your stroke on the trying block and cannot tell it from the rest. It is somewhere under the newer ones, counted by nobody, as every cut there is."
+keepsake = "A pale curl of wood from the top of the trying block at the Well, shaved off by a stroke that counts for nothing."
+
+[[features]]
+name = "whetstone"
+text = "A long gray stone, the size of a loaf, set into the turf beside the trying block and bedded there so it will not rock. Its top is worn into a smooth saddle, darker at the middle where it is wetted from the trough, and its ends are still rough. A little gray slurry has dried in the saddle's bottom, and a thumbprint is pressed into it."
+
+[[features]]
 name = "trough"
 text = "A long stone trough beside the post, fed by hand from the windlass bucket. Its lip is worn into a dip at one end, where diggers wash their tools before they drink."
 
@@ -69,4 +80,4 @@ mark = "You let a drop fall into the cup before Ivvet's seat, the last before th
 marked = "Ivvet's cup is dry again, as shallow as ever. If the company grinds the cups as the columns grow, it will deepen as hers does."
 +++
 
-A ring of fitted stones a little way along the hillside from the great door, with a windlass over it and a trough beside it. The company dug the well in the first summer, and the first stones out of the cut went into its ring. One is broader than the rest and worn smooth on top, where water has been poured every morning since: the kerbstone. Whoever draws the first bucket of the day pours it there and says a name under their breath. Hill dwarves count well-diggers among their kept; which one this water is for, the company tells no one who is not on the tally. The tally post stands by the trough, a squared trunk twice a dwarf's height, cut on all four faces into columns, one for each digger, with that digger's mark at its head. The oldest columns have reached the ground and turned the corner. No line has been cut under any of them, and nothing on the post says who is to pay for the days above. Flat stones are set along the trough for sitting, and it is here, each winter, that the company sits down to argue it.
+A ring of fitted stones a little way along the hillside from the great door, with a windlass over it and a trough beside it. The company dug the well in the first summer, and the first stones out of the cut went into its ring. One is broader than the rest and worn smooth on top, where water has been poured every morning since: the kerbstone. Whoever draws the first bucket of the day pours it there and says a name under their breath. Hill dwarves count well-diggers among their kept; which one this water is for, the company tells no one who is not on the tally. The tally post stands by the trough, a squared trunk twice a dwarf's height, cut on all four faces into columns, one for each digger, with that digger's mark at its head. The oldest columns have reached the ground and turned the corner. No line has been cut under any of them, and nothing on the post says who is to pay for the days above. At its foot stands a stub of the same trunk, the trying block, where the knife's edge is tried each morning before the day is cut. Flat stones are set along the trough for sitting, and it is here, each winter, that the company sits down to argue it.

@@ -8,6 +8,11 @@ words = ["tally", "post", "column", "columns", "tally line", "debt", "pay"]
 line = "\"One column a digger, one notch a day of the cut. Mine's the third on this face. Nobody has cut a line under any of them, because a line says the debt's settled, and nobody has agreed who owes it. Hill dwarves don't forget a debt. We just don't always know whose it is.\""
 
 [[topics]]
+words = ["trying block", "block", "whetstone", "hone", "edge", "old knife"]
+line = "\"I try the edge there before I cut anybody's day. A notch on the post is a day somebody's owed for, so it had better be clean, and the first stroke of a morning never is. The block came off the top of the post when we cut it to height. Try the old knife on it if you like. Nothing cut on the block is counted, by me or anybody. It's the one bit of that trunk nobody argues over.\""
+asks = ["What is the trying block for?", "Can I try the old knife on the block?"]
+
+[[topics]]
 words = ["kerbstone", "first water", "pour", "poured", "bucket", "kept", "well digger"]
 line = "\"First water to the kerbstone, before any of us drinks. The kept go on while someone remembers them, and this one dug wells. Whose name I say over it is the company's, and you're not on the tally. Don't take it ill. It isn't mine to give.\""
 asks = ["Who is the first water poured for?"]

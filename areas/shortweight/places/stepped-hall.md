@@ -13,7 +13,7 @@ description = "A gap at the counter's far end, where the raised floor runs on in
 
 [[exits]]
 name = "down"
-to = "areas/shortweight/places/the-face"
+to = "areas/shortweight/places/crooked-steps"
 description = "A rough opening in the low side's floor near the door, and the company's crooked steps going down."
 
 [[features]]

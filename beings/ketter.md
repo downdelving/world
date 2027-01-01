@@ -26,6 +26,11 @@ line = "\"I've been up to the mouth of it. That's the nearest I've come to insid
 asks = ["Have you been up to the shaft?", "What's up at the head of the shaft?"]
 
 [[topics]]
+words = ["lamp niche", "niche", "lamp", "soot", "stone seat", "shoulder", "doorward", "keeper of the door"]
+line = "\"That seat was cut for whoever kept the door, and cut facing out, so they'd see who came up the road before the road saw them. My people keep a door that way. Somebody sits by it with the lamp lit, and the lamp's the asking: lit says come up, dark says go on by. That one's been dark since long before the company came. I've not sat in the seat, and I've not lit the lamp. It isn't mine to ask anybody in.\""
+asks = ["Why is the lamp niche dark?", "Who sat on the stone seat by the door?"]
+
+[[topics]]
 words = ["doorway", "low door", "hole", "cut", "hall", "go in"]
 line = "\"You don't go into a house through its wall. They did, and called the hall theirs, and they cut it four summers and called that a debt. I've not been through their hole, and I won't.\""
 

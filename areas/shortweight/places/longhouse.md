@@ -16,6 +16,11 @@ to = "areas/shortweight/places/door-yard"
 description = "Out under the turf eaves and back along the hillside to the Door Yard and the great door."
 
 [[exits]]
+name = "woodshed"
+to = "areas/shortweight/places/woodshed"
+description = "Out by the door and round the gable, under the turf eaves, to where the company keeps the wood for the fire."
+
+[[exits]]
 name = "cellar"
 to = "areas/shortweight/places/cold-cellar"
 description = "A plank door in the back wall beside the hearth, low enough that a dwarf stoops, and earth steps going down into the hill behind it."

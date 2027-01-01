@@ -6,6 +6,11 @@ name = "yard"
 to = "areas/shortweight/places/door-yard"
 description = "The trodden path back along the hillside to the great door."
 
+[[exits]]
+name = "down"
+to = "areas/shortweight/places/drinking-stone"
+description = "A path trodden by hooves, going down the steep hillside beside the runnel that takes the trough's overflow."
+
 [[features]]
 name = "kerbstone"
 text = "The same gray stone as the rest of the ring, but darker, where four summers of poured water have soaked into it. Its top is worn into a shallow dish, smoother than anything else at the well. Most mornings a little water still stands in the dish, and by noon it has gone. Nothing is cut on it."
@@ -29,7 +34,7 @@ text = "A long gray stone, the size of a loaf, set into the turf beside the tryi
 
 [[features]]
 name = "trough"
-text = "A long stone trough beside the post, fed by hand from the windlass bucket. Its lip is worn into a dip at one end, where diggers wash their tools before they drink."
+text = "A long stone trough beside the post, fed by hand from the windlass bucket. Its lip is worn into a dip at one end, where diggers wash their tools before they drink. What spills over the dip runs away down the hillside in a runnel lined with slates."
 
 [[features]]
 name = "seats"

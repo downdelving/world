@@ -36,6 +36,11 @@ words = ["stopping stick", "hazel stick", "stick", "door bunk", "door bunks", "s
 line = "\"There's a notch on Gessa's stick for me, the snow night. It's the one count on this hill I'm on and don't owe for. I asked her in the morning what the night came to. She said a stranger doesn't pay for a night, and cut the notch, and that was all the reckoning there was. I've never had a reckoning that short, before or since.\""
 
 [[topics]]
+words = ["ox", "oxen", "drinking stone", "bowl", "hobble", "path", "horns"]
+line = "\"The ox drinks at the stone below their well, same as I do. Up the path from the fan, not through their yard. An ox in the yard is a debt by supper. My mark's on the slab there, the horns. I cut it the first time I came up, and I go over it every load, so it's the deepest on the stone. It's the one place on this hill with my mark on it that isn't chalk.\""
+asks = ["Where does your ox drink?", "Is your mark on the slab at the drinking stone?"]
+
+[[topics]]
 words = ["kerbstone", "first water", "kept", "ford"]
 line = "\"We keep ours at the ford. You say the name over the water as the wheels go through, and the water takes it on down. Up here they pour it on a stone and keep it. I wouldn't tell them who I name, either. That's one thing the company and I agree on.\""
 +++

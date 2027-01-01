@@ -1,5 +1,15 @@
 +++
 name = "The Door Yard"
+sounds = [
+    "The wind gets up on the hill above. At the great door's seam a low murmur starts at the lowest wedge, rises with the gust, and falls away as it drops.",
+    "Cold air comes steadily out of the low doorway, smelling of cut stone. From somewhere far inside comes the knock of a pick at the face, then the scrape of a basket dragged over rock.",
+    "Smoke from the longhouse roof drifts across the yard on the wind, smelling of onion and barley, and thins out over the tip.",
+    "A wagtail lands on the waiting stone by the low doorway, looks at the doorway for a while with its tail going, and flies off unasked.",
+    "Rain comes over the hill in a gray sheet and rattles on the spoil of the yard. It runs down the great door's face, and the nine brown streaks under the wedges go dark.",
+    "Someone just inside the low doorway says a word you don't catch, and another voice answers it, lower. Then there is only the cold air coming out.",
+    "Over at the tip a basket is emptied. Rock goes rattling down the fan for a long while, and a pale dust drifts up over the yard's edge and settles.",
+    "A gust comes down off the turf, and the door draws it in at the wedges like breath through teeth. A pinch of dust on the sill leans toward the seam, then lies still.",
+]
 
 [[exits]]
 name = "in"

@@ -14,7 +14,7 @@ description = "Back along the foot of the great door, past the wedges and the oi
 
 [[features]]
 name = "frame"
-text = "Three courses of dressed gray stone step back into the hill from the edge of the great door, each as wide as a hand is long. They are the same stone as the slabs, fitted as close, and their edges are still sharp. The turf of the hillside hangs over the top course in a lip of grass and roots. On this side of the door nobody has cut into the frame, and it runs on unbroken until the hill covers it."
+text = "Three courses of dressed gray stone step back into the hill from the edge of the great door, each as wide as a hand is long. They are the same stone as the slabs, fitted as close, and their edges are still sharp. The turf of the hillside hangs over the top course in a lip of grass and roots. On this side of the door nobody of the company has cut into the frame, and it runs on unbroken until the hill covers it."
 
 [[features]]
 name = "niche"

@@ -22,6 +22,11 @@ words = ["whose name", "what name", "which name", "the name", "her name", "his n
 line = "\"Not the name. You've asked it straight, so I'll tell you how it goes instead. It's said under the breath, so the stone hears it and the drinkers don't, and only by whoever drew the bucket. The morning you're on the tally and it's your turn at the windlass, somebody will tell you. Not before.\""
 
 [[topics]]
+words = ["first stick", "first tally", "hazel stick", "old stick", "woodshed", "rail", "burn", "burned"]
+line = "\"The first summer there was no post, so each of us notched our own days on a hazel stick and kept it in our belt. When the post went up, I cut every stick onto it, notch for notch, at the head of each column, with the diggers standing by to watch me do it. Then we hung the sticks in the woodshed. A stick goes in the fire when what's on it is paid. They're hung a stride from the wood, and nobody has put one in.\""
+asks = ["What are the old sticks in the woodshed?", "Why were the first sticks never burned?"]
+
+[[topics]]
 words = ["line under", "cut a line", "settle", "settled", "close", "closed"]
 line = "\"Agreement, and we've none. Some say the house owes us for opening it. Some say we owe the house, or whoever's behind that door, for every stone we took. Ivvet says nobody owes anybody and she's digging a claim. Each winter we sit at the trough and argue it, and each spring we go back to digging.\""
 

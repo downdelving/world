@@ -32,6 +32,11 @@ to = "areas/shortweight/places/shaft-head"
 description = "A trodden track up the turf beside the great door, to the open hillside above the hall."
 
 [[exits]]
+name = "shoulder"
+to = "areas/shortweight/places/doors-shoulder"
+description = "Along the foot of the great door, past the seam and the oil-dark sill, to where its frame steps back into the hill on the far side from the low doorway."
+
+[[exits]]
 name = "road"
 to = "areas/shortweight/places/the-tip"
 description = "The edge of the yard, where the company tips its spoil and the mended road comes up."

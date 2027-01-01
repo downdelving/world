@@ -11,14 +11,17 @@ asks = ["Have you seen the carved door in the cellar?", "What is a carved door t
 [[topics]]
 words = ["oil", "pour", "sill", "kept", "dead", "jar"]
 line = "\"A little oil on the sill, each evening. My people keep their dead in stone, deep, and mine were kept in a house like this one. Whether it was this one, I can't swear. I pour here because it's the nearest I can come.\""
+asks = ["Why do you pour oil on the sill?"]
 
 [[topics]]
 words = ["notches", "notch", "sevens", "seven", "count", "short weight", "shortweight"]
 line = "\"Sevens. My grandmother counted in sevens, and her mother before her. Whoever cut those notches counted the way we do, and the company reads them as cheating because cheating is what it expected to find. I've not seen them myself. I'm going by what Hodda told me.\""
+asks = ["What do you make of the sevens?"]
 
 [[topics]]
 words = ["great door", "door", "wedges", "wedge", "seam"]
 line = "\"Driven from within, and well driven. By my people, if you want my guess, and you'll get no thanks for it on this hill. What they shut in, or shut out, I don't know. Nobody who knew has come out to say.\""
+asks = ["Who drove the wedges in the great door?"]
 
 [[topics]]
 words = ["shaft", "shaft head", "mouth", "above the hall", "up the hill", "hillside", "breathes"]
@@ -26,8 +29,14 @@ line = "\"I've been up to the mouth of it. That's the nearest I've come to insid
 asks = ["Have you been up to the shaft?", "What's up at the head of the shaft?"]
 
 [[topics]]
+words = ["lamp niche", "niche", "lamp", "soot", "stone seat", "shoulder", "doorward", "keeper of the door"]
+line = "\"That seat was cut for whoever kept the door, and cut facing out, so they'd see who came up the road before the road saw them. My people keep a door that way. Somebody sits by it with the lamp lit, and the lamp's the asking: lit says come up, dark says go on by. That one's been dark since long before the company came. I've not sat in the seat, and I've not lit the lamp. It isn't mine to ask anybody in.\""
+asks = ["Why is the lamp niche dark?", "Who sat on the stone seat by the door?"]
+
+[[topics]]
 words = ["doorway", "low door", "hole", "cut", "hall", "go in"]
 line = "\"You don't go into a house through its wall. They did, and called the hall theirs, and they cut it four summers and called that a debt. I've not been through their hole, and I won't.\""
+asks = ["Why won't you go in by the low doorway?"]
 
 [[topics]]
 words = ["rubbing", "rubbed", "cloth", "scrap of cloth", "my rubbing", "chalk rubbing", "drawn them", "drawn right"]
@@ -37,10 +46,12 @@ asks = ["I have a chalk rubbing of the signs. Can you read it?", "Will you look 
 [[topics]]
 words = ["signs", "hollows", "weigh room", "eye"]
 line = "\"Every hill dwarf on this hill has asked me to read them, as if I'd know. I don't. I haven't seen them, and nobody's drawn them for me right. If they're ours, they're older than any hand I learned from.\""
+asks = ["Can you read the signs?"]
 
 [[topics]]
 words = ["tally", "post", "column", "debt", "pay", "company", "hodda"]
 line = "\"Hodda brings me water and won't tell me the name she says over her stone. That's fair. I don't tell her mine. As for their post: a notch for every day, and not one of them ever asked whose rock it was.\""
+asks = ["What do you think of their tally post?"]
 
 [[topics]]
 words = ["first water", "kerbstone", "bucket", "poured", "well digger", "well diggers"]
@@ -60,6 +71,7 @@ asks = ["Why don't you sit on the waiting stone?", "Will they ask me in?"]
 [[topics]]
 words = ["loaf", "bread", "cook", "gessa", "oven"]
 line = "\"The cook's loaf, when nobody's stopping in their door bunks. She sets it on the step outside their low door and I fetch it from there, and no farther. Bread's not a debt, and a cook's not a company. I offered her coin for it once. She said a loaf out of her oven isn't for sale, and put it back on the step.\""
+asks = ["Where does your bread come from?"]
 +++
 
 A mountain dwarf, narrower than the hill dwarves and grayer, sits on a folded blanket at the foot of the great door with a pack beside him and a small stoppered jar in his lap. He came up the mended road this spring and is not on the company's tally. He has not gone in by their low doorway, and each evening he pours a little oil on the sill.

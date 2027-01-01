@@ -1,5 +1,14 @@
 +++
 name = "The Longhouse"
+sounds = [
+    "The banked fire settles on the hearth with a soft crack. A thread of smoke finds the hole in the roof, and the rest of it hangs under the ridge pole.",
+    "The pot ticks on its chain as it heats, and the barley in it gives one slow blup, and after a while another.",
+    "The clay oven ticks as the fire's heat comes through the hearth stones into it. The flat stone stays in its mouth.",
+    "Wind goes over the turf roof with a long hush, and the plank door to the cellar knocks once in its frame, as if the hill behind it had drawn a breath.",
+    "The hazel stick by the door bunks turns a little on its thong in the draught from the door, and its eleven notches catch the firelight one after another.",
+    "Rain drums on the turf roof so softly that it comes as a smell more than a sound, wet earth and smoke. A drip falls into the bottom door bunk.",
+    "Somebody knocks the shelf by the hearth in passing, and the peas in the one crock rattle and go still. The other crock makes no sound.",
+]
 
 [[exits]]
 name = "yard"

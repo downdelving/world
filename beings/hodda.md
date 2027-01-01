@@ -46,6 +46,11 @@ words = ["cut", "doorway", "spoil", "summers", "dig", "well"]
 line = "\"We dug the well the first summer, and the first stones out of the cut went into its ring. You don't start a debt without water. Four summers it took, beside a door we couldn't open, and the spoil went into the road's ruts.\""
 
 [[topics]]
+words = ["drinking stone", "bowl", "runnel", "overflow", "ox", "oxen", "slab", "stranger"]
+line = "\"Pell pecked that bowl the first summer, the week the ring was done, with the point of his pick. The carters' oxen were drinking at the trough before the company had, and he said that wouldn't do for the oxen or for us. He asked for no day for it, and I cut none. What runs down there has gone past the first water and every seat, so nobody counts it. The slab's for whoever drinks there and isn't on the post. A mark on it is a name, not a day.\""
+asks = ["What is the drinking stone for?", "Whose marks are on the slab by the drinking stone?"]
+
+[[topics]]
 words = ["change your mind", "change my mind", "changed your mind", "make up your mind", "would it take", "make you agree", "come round", "win you over"]
 line = "\"It isn't my mind that wants changing. I hold the knife; I don't choose the line. The winter every seat says the same, whichever way they say it, I'll cut a line under every column the next morning, before the first water. I've told them so. Each of them hears it as the others coming round.\""
 asks = ["What would change your mind?", "What would it take to make you agree?"]

@@ -55,6 +55,11 @@ asks = ["Who is the small loaf in the oven for?", "When do you bake?"]
 words = ["stopping stick", "hazel stick", "stick", "nights", "eleven", "notched stick"]
 line = "\"Nights stopped. A notch for every night a stranger's slept in the door bunks, since the first autumn. Eleven, and Dallow's is the one in the middle, the snow night. It's not a debt and it's not a tally, whatever it looks like. It's so I can say the door bunks have been good for something, the day the company asks why we keep two blankets folded for nobody. Nobody's asked yet.\""
 asks = ["What does the notched stick by the door count?", "Why do you notch the hazel stick?"]
+
+[[topics]]
+words = ["woodshed", "firewood", "woodpile", "armful", "wood for the fire", "axe"]
+line = "\"Dallow brings it up under the meal, a load at a time, and it goes on her slate with the sacks. Getting it from the stack to my hearth is nobody's job. Whoever comes in off the face brings an armful round by the door, and I've never once had to ask. If I had to ask, I'd have to count, and the day I count armfuls somebody will want a column for them.\""
+asks = ["Who carries in the firewood?", "Where does the firewood come from?"]
 +++
 
 A hill dwarf with a broad, scalded forearm and her sleeves pinned up past the elbow stands at the hearth end of the longhouse, working a rag round the crusted rim of the company's pot. The long spoon hangs on its peg at her elbow, as long as she is, its bowl worn lopsided by her hand. Her hair is bound back in a cloth gone brown with smoke. No digger's mark is burned into the post of any bunk near her; she sleeps, she says, wherever the fire is.

@@ -1,5 +1,13 @@
 +++
 name = "The Well"
+sounds = [
+    "The wind leans on the windlass handle, and the drum creaks a quarter turn and back. Far down the well, water slaps once against the stones of the shaft.",
+    "Someone at the trough tries an edge on the trying block: three short strokes, a pause, a fourth. Then the old knife is pushed back into the block's corner.",
+    "The windlass turns, the rope comes up wet over the drum, and a full bucket knocks against the ring before it is tipped into the trough. At the dip in the lip the runnel starts up and goes on down the hill.",
+    "Rain comes along the hillside. It fills the cups on the trough's lip one after another, the deep ones last, and runs out over all of them alike.",
+    "From the Door Yard comes the long rattle of a basket emptied at the tip, and after it only the drip from the bucket on its hook.",
+    "A crow lands on top of the tally post, walks the width of it, and looks down one face and then another. Then it goes, and nothing on the post is any different.",
+]
 
 [[exits]]
 name = "yard"

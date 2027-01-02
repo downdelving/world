@@ -6,6 +6,7 @@ idle = "Hodda looks up from her knife. \"Ask what you came to ask. I'll tell you
 [[topics]]
 words = ["tally", "post", "column", "columns", "tally line", "debt", "pay"]
 line = "\"One column a digger, one notch a day of the cut. Mine's the third on this face. Nobody has cut a line under any of them, because a line says the debt's settled, and nobody has agreed who owes it. Hill dwarves don't forget a debt. We just don't always know whose it is.\""
+asks = ["What does the tally post count?", "Who is to pay for the days on the post?"]
 
 [[topics]]
 words = ["trying block", "block", "whetstone", "hone", "edge", "old knife"]
@@ -20,6 +21,7 @@ asks = ["Who is the first water poured for?"]
 [[topics]]
 words = ["whose name", "what name", "which name", "the name", "her name", "his name"]
 line = "\"Not the name. You've asked it straight, so I'll tell you how it goes instead. It's said under the breath, so the stone hears it and the drinkers don't, and only by whoever drew the bucket. The morning you're on the tally and it's your turn at the windlass, somebody will tell you. Not before.\""
+asks = ["Whose name do you say over the kerbstone?"]
 
 [[topics]]
 words = ["first stick", "first tally", "hazel stick", "old stick", "woodshed", "rail", "burn", "burned"]
@@ -29,26 +31,32 @@ asks = ["What are the old sticks in the woodshed?", "Why were the first sticks n
 [[topics]]
 words = ["line under", "cut a line", "settle", "settled", "close", "closed"]
 line = "\"Agreement, and we've none. Some say the house owes us for opening it. Some say we owe the house, or whoever's behind that door, for every stone we took. Ivvet says nobody owes anybody and she's digging a claim. Each winter we sit at the trough and argue it, and each spring we go back to digging.\""
+asks = ["Why has nobody cut a line under a column?"]
 
 [[topics]]
 words = ["sevens", "seven", "fives", "five"]
 line = "\"Fives on the post, because a hand has five, and a hill dwarf counts on the hand she cuts with. The sevens under that counter are somebody else's count. Brask says a cheat's, and Ketter says his grandmother's. Could be both. I don't count in sevens, so I don't argue about them.\""
+asks = ["Why does the company count in fives?"]
 
 [[topics]]
 words = ["wedges", "wedge", "great door", "seam", "door"]
 line = "\"Iron wedges, driven from within. Who drove them, and why: ask three of us and you'll get four answers. I don't give one.\""
+asks = ["Who drove the wedges in the great door?"]
 
 [[topics]]
 words = ["stair", "walled", "wall"]
 line = "\"Walled from the other side. The company hasn't agreed what to do about it, and I won't tell you which way I'd go.\""
+asks = ["What will the company do about the walled stair?"]
 
 [[topics]]
 words = ["eye", "beam", "hollows", "weigh room", "brask"]
 line = "\"I've stood in that room once. A lamp hung from that eye, I'd say, to see the weighing by. Brask says it was a balance beam and calls me a fool for the lamp. Ask him; he's sure enough for both of us.\""
+asks = ["What hung from the iron eye in the Weigh Room?"]
 
 [[topics]]
 words = ["cut", "doorway", "spoil", "summers", "dig", "well"]
 line = "\"We dug the well the first summer, and the first stones out of the cut went into its ring. You don't start a debt without water. Four summers it took, beside a door we couldn't open, and the spoil went into the road's ruts.\""
+asks = ["How long did the cut take?", "When was the well dug?"]
 
 [[topics]]
 words = ["drinking stone", "bowl", "runnel", "overflow", "ox", "oxen", "slab", "stranger"]

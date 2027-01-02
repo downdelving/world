@@ -1,5 +1,12 @@
 +++
 name = "The Drinking Stone"
+sounds = [
+    "The runnel falls off its lip of slate into the bowl with a small, steady sound, like someone pouring who never comes to the end of it.",
+    "Up the hill the windlass creaks and a bucket is tipped into the trough. A little after, the runnel beside the path runs quicker, and the bowl spills over its notch in a thicker braid.",
+    "Somewhere below the fan an ox lows, once, and after a while again, nearer the path.",
+    "Wind comes up the slope and combs the cress in the runnel flat, and lets it up again.",
+    "Rain pocks the water in the bowl. The slab beside it goes dark all over, and for a while every mark on it is the same color as the stone.",
+]
 
 [[exits]]
 name = "up"

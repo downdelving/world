@@ -34,6 +34,11 @@ line = "\"If the chalk were mine? I'd not take it to the post. The post is for w
 asks = ["What would you count if the chalk were yours?", "Where would the carriers keep their own tally?"]
 
 [[topics]]
+words = ["lamp", "lamps", "lamp shelf", "oil", "crock", "dipper", "fill", "filled", "wick", "no mark", "unmarked lamp"]
+line = "\"I fill them. A pick wants two hands and a dipper wants one, so the lamps came to me. Every morning before the first of them goes down, each lamp on the shelf full to the lip, and a stroke on the crock when Dallow tops it up. The one with no mark I leave dry. A full lamp by the steps is as good as saying go on down, and the face isn't mine to send anybody to. If you're going, fill it yourself. Nobody will stop you, and nobody will cut a stroke for it.\""
+asks = ["Who fills the lamps?", "Why is the lamp with no mark left dry?"]
+
+[[topics]]
 words = ["cellar", "deep", "how deep", "digging toward", "ivvet"]
 line = "\"Ivvet says a cellar, because the company says so. I carry what comes up. What it's coming up out of isn't mine to name, and I don't go down any farther than the baskets.\""
 

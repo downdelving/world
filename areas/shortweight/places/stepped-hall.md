@@ -7,6 +7,11 @@ to = "areas/shortweight/places/door-yard"
 description = "The low doorway, and daylight on the yard beyond it."
 
 [[exits]]
+name = "lamps"
+to = "areas/shortweight/places/lamp-shelf"
+description = "Just inside the low doorway, a crooked opening in the side of the company's passage, and a smell of lamp oil."
+
+[[exits]]
 name = "behind"
 to = "areas/shortweight/places/weigh-room"
 description = "A gap at the counter's far end, where the raised floor runs on into the rock."

@@ -14,6 +14,11 @@ line = "\"A little oil on the sill, each evening. My people keep their dead in s
 asks = ["Why do you pour oil on the sill?"]
 
 [[topics]]
+words = ["i pour", "let me pour", "pour some", "sweep", "sweeping", "swept", "spoil back", "give the door", "something to give"]
+line = "\"Pour? No. It's my jar and my dead, and a drop of yours on that stone would be for nobody. But their yard creeps onto the sill every day, and I sweep it off before I pour, with the side of my hand, the way my people sweep a threshold. Do that, if you want to give the door something. Sweeping isn't asking anybody in, and it's no debt. The door won't thank you. It's never thanked me.\""
+asks = ["Can I pour oil on the sill?", "Who sweeps the spoil back from the sill?"]
+
+[[topics]]
 words = ["notches", "notch", "sevens", "seven", "count", "short weight", "shortweight"]
 line = "\"Sevens. My grandmother counted in sevens, and her mother before her. Whoever cut those notches counted the way we do, and the company reads them as cheating because cheating is what it expected to find. I've not seen them myself. I'm going by what Hodda told me.\""
 asks = ["What do you make of the sevens?"]

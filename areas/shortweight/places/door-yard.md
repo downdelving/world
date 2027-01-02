@@ -52,6 +52,9 @@ text = "Iron, square in section, a thumb's width where the tips show. There are 
 [[features]]
 name = "sill"
 text = "The great door's sill, one long block of the same gray stone. At its middle the stone is darker in a patch the size of two hands, and it smells faintly of lamp oil. The company's spoil has been swept back from the sill there, though nowhere else along the door."
+mark = "You crouch at the sill and sweep the yard's grit back off the oil-dark patch with the side of your hand, a little at a time, until the gray stone is bare from edge to edge. The patch smells of oil. You have poured nothing on it and asked nothing of it. It is only clean."
+marked = "The oil-dark patch on the sill is bare, as you left it or as someone has left it since. Grit will creep back onto it from the yard by morning, as it always does, and somebody will sweep it off again."
+keepsake = "The grit on the side of your hand from sweeping the great door's sill at Shortweight clean, where a mountain dwarf pours a little oil at dusk for his dead."
 
 [[features]]
 name = "seam"
